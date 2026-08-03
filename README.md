@@ -39,6 +39,9 @@ This project applies that same logic, at small scale to a synthetic dataset.
 - `re` (regex) for text pattern scrubbing
 - Built and run in a Kaggle Notebook
 
+## Link to kaggle notebook
+- https://www.kaggle.com/code/shsu614/notebook8ccfb0a535
+
 ## How to run
 
 1. Open the notebook in Kaggle  or Jupyter locally
