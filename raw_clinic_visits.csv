@@ -1,0 +1,501 @@
+Patient_ID,Location,Admission_Date,Discharge_Date,Age,Age_Group,Gender,Condition_Type,Department,Severity_Score,Length_of_Stay,Insurance_Type,Discharge_Status,Readmission_Within_30_Days,Clinical_Notes
+1,"Miami, FL",2023-05-21,2023-05-22,4,0-12,Other,Mild Skin Rash,Dermatology,2,1,Medicare,Home,No,Patient presented with mild skin rash; advised rest and follow-up as needed.
+2,"Atlanta, GA",2023-02-17,2023-02-18,5,0-12,Male,Hearing Checkup,ENT,2,1,Private,Home,No,"Hearing Checkup evaluated; patient responded well to care, sent home with advice."
+3,"Boston, MA",2023-03-23,2023-03-26,8,0-12,Male,Growth Checkup,Pediatrics,3,3,Medicaid,Home,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+4,"Miami, FL",2023-07-03,2023-07-05,49,41-60,Male,Common Cold,General Medicine,3,2,Private,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+5,"Louisville, KY",2023-11-13,2023-11-13,38,25-40,Other,Routine Checkup,General Medicine,3,0,Medicare,Home,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+6,"Columbus, OH",2023-05-23,2023-05-26,13,13-24,Female,Seasonal Flu,General Medicine,3,3,Medicare,Home - Follow-up Advised,No,"Mild case of seasonal flu; standard care provided, patient discharged same day."
+7,"Miami, FL",2023-03-29,2023-03-30,78,61+,Other,Mild Skin Rash,Dermatology,2,1,Self-Pay,Home - Follow-up Advised,No,Routine visit for mild skin rash; no complications noted.
+8,"Phoenix, AZ",2023-01-17,2023-01-19,8,0-12,Male,Routine Skin Checkup,Dermatology,4,2,Medicaid,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+9,"Portland, OR",2023-08-23,2023-08-24,12,0-12,Other,Growth Checkup,Pediatrics,3,1,Medicare,Home,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+10,"Chicago, IL",2023-07-05,2023-07-06,75,61+,Female,Minor Acne,Dermatology,2,1,Self-Pay,Home,No,Patient presented with minor acne; advised rest and follow-up as needed.
+11,"Chicago, IL",2023-02-02,2023-02-05,13,13-24,Other,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,Yes,Patient presented with mild fever; advised rest and follow-up as needed.
+12,"Nashville, TN",2023-11-25,2023-11-27,69,61+,Female,Mild Skin Rash,Dermatology,1,2,Medicaid,Home - Follow-up Advised,No,"Mild case of mild skin rash; standard care provided, patient discharged same day."
+13,"Portland, OR",2023-11-17,2023-11-19,65,61+,Male,Sore Throat,ENT,2,2,Medicare,Home - Follow-up Advised,No,Patient presented with sore throat; advised rest and follow-up as needed.
+14,"Phoenix, AZ",2023-02-27,2023-03-01,63,61+,Male,Mild Sinus Congestion,ENT,3,2,Medicare,Home,No,Patient presented with mild sinus congestion; advised rest and follow-up as needed.
+15,"Chicago, IL",2023-09-30,2023-10-01,63,61+,Male,Minor Headache,General Medicine,2,1,Self-Pay,Home,No,"Minor Headache evaluated; patient responded well to care, sent home with advice."
+16,"Louisville, KY",2023-06-09,2023-06-12,6,0-12,Other,Ear Infection,Pediatrics,3,3,Self-Pay,Home - Follow-up Advised,No,Patient presented with ear infection; advised rest and follow-up as needed.
+17,"Miami, FL",2023-04-28,2023-04-29,76,61+,Other,Dental Cavity,Dental,1,1,Private,Home,No,Patient presented with dental cavity; advised rest and follow-up as needed.
+18,"Seattle, WA",2023-05-23,2023-05-26,66,61+,Male,Dental Cavity,Dental,2,3,Medicare,Home - Follow-up Advised,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+19,"Nashville, TN",2023-08-09,2023-08-11,3,0-12,Other,Common Cold,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,Patient presented with common cold; advised rest and follow-up as needed.
+20,"Dallas, TX",2023-05-08,2023-05-09,44,41-60,Male,Allergy,General Medicine,2,1,Self-Pay,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+21,"Seattle, WA",2023-02-20,2023-02-20,14,13-24,Other,Common Cold,Pediatrics,1,0,Private,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+22,"Atlanta, GA",2023-07-14,2023-07-14,1,0-12,Male,Growth Checkup,Pediatrics,4,0,Medicaid,Home - Follow-up Advised,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+23,"Portland, OR",2023-01-30,2023-01-30,9,0-12,Male,Mild Fever,Pediatrics,3,0,Private,Home,No,Routine visit for mild fever; no complications noted.
+24,"Miami, FL",2023-02-05,2023-02-05,11,0-12,Male,Routine Checkup,General Medicine,1,0,Medicare,Home - Follow-up Advised,No,Routine visit for routine checkup; no complications noted.
+25,"Denver, CO",2023-08-03,2023-08-05,80,61+,Male,Ear Infection,ENT,3,2,Medicare,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+26,"Portland, OR",2023-02-07,2023-02-07,59,41-60,Female,Routine Skin Checkup,Dermatology,4,0,Private,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+27,"Boston, MA",2023-07-09,2023-07-11,2,0-12,Male,Vaccination Visit,Pediatrics,2,2,Self-Pay,Home - Follow-up Advised,No,Patient presented with vaccination visit; advised rest and follow-up as needed.
+28,"Phoenix, AZ",2023-03-10,2023-03-12,85,61+,Male,Routine Skin Checkup,Dermatology,1,2,Private,Home,No,Routine visit for routine skin checkup; no complications noted.
+29,"Denver, CO",2023-11-21,2023-11-23,27,25-40,Other,Routine Skin Checkup,Dermatology,4,2,Medicaid,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+30,"Houston, TX",2023-11-23,2023-11-25,43,41-60,Male,Common Cold,General Medicine,2,2,Self-Pay,Home - Follow-up Advised,No,Patient presented with common cold; advised rest and follow-up as needed.
+31,"Miami, FL",2023-07-09,2023-07-10,70,61+,Male,Allergy,Dermatology,4,1,Medicare,Home,No,Patient presented with allergy; advised rest and follow-up as needed.
+32,"Louisville, KY",2023-02-22,2023-02-22,32,25-40,Other,Routine Cleaning,Dental,3,0,Self-Pay,Home,No,Routine visit for routine cleaning; no complications noted.
+33,"Houston, TX",2023-06-20,2023-06-23,0,0-12,Male,Growth Checkup,Pediatrics,2,3,Medicaid,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+34,"Louisville, KY",2023-08-24,2023-08-26,29,25-40,Male,Allergy,General Medicine,3,2,Medicare,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+35,"Dallas, TX",2023-06-29,2023-07-02,9,0-12,Female,Tooth Sensitivity,Dental,3,3,Private,Home,No,Routine visit for tooth sensitivity; no complications noted.
+36,"Portland, OR",2023-11-02,2023-11-05,5,0-12,Male,Mild Sinus Congestion,ENT,3,3,Medicaid,Home - Follow-up Advised,No,Patient presented with mild sinus congestion; advised rest and follow-up as needed.
+37,"Columbus, OH",2023-08-12,2023-08-12,32,25-40,Male,Prenatal Checkup,Gynecology,1,0,Medicare,Home - Follow-up Advised,No,"Mild case of prenatal checkup; standard care provided, patient discharged same day."
+38,"Portland, OR",2023-06-03,2023-06-05,85,61+,Male,Mild Sinus Congestion,ENT,4,2,Medicaid,Home - Follow-up Advised,No,Routine visit for mild sinus congestion; no complications noted.
+39,"Denver, CO",2023-03-31,2023-04-02,12,0-12,Other,Growth Checkup,Pediatrics,4,2,Private,Home - Follow-up Advised,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+40,"Columbus, OH",2023-04-20,2023-04-23,44,41-60,Other,General Consultation,Gynecology,2,3,Private,Home - Follow-up Advised,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+41,"Phoenix, AZ",2023-04-12,2023-04-13,40,25-40,Male,Seasonal Flu,General Medicine,1,1,Private,Home,Yes,Patient presented with seasonal flu; advised rest and follow-up as needed.
+42,"Atlanta, GA",2023-12-23,2023-12-26,52,41-60,Male,General Consultation,Gynecology,4,3,Self-Pay,Home,No,Patient presented with general consultation; advised rest and follow-up as needed.
+43,"Boston, MA",2023-12-23,2023-12-26,29,25-40,Male,Allergy,General Medicine,1,3,Medicare,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+44,"Boston, MA",2023-09-16,2023-09-19,57,41-60,Other,Routine Skin Checkup,Dermatology,4,3,Medicare,Home - Follow-up Advised,No,Routine visit for routine skin checkup; no complications noted.
+45,"Louisville, KY",2023-11-17,2023-11-18,67,61+,Female,Routine Skin Checkup,Dermatology,3,1,Self-Pay,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+46,"Houston, TX",2023-03-12,2023-03-13,70,61+,Male,Tooth Sensitivity,Dental,2,1,Self-Pay,Home,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+47,"Phoenix, AZ",2023-08-01,2023-08-01,50,41-60,Female,Mild Cramps,Gynecology,2,0,Self-Pay,Home - Follow-up Advised,No,Patient presented with mild cramps; advised rest and follow-up as needed.
+48,"Dallas, TX",2023-06-30,2023-07-02,62,61+,Male,Hearing Checkup,ENT,4,2,Self-Pay,Home,No,"Hearing Checkup evaluated; patient responded well to care, sent home with advice."
+49,"Phoenix, AZ",2023-12-09,2023-12-09,40,25-40,Female,Routine Checkup,Gynecology,4,0,Medicare,Home - Follow-up Advised,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+50,"Denver, CO",2023-08-08,2023-08-08,21,13-24,Other,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+51,"Atlanta, GA",2023-07-14,2023-07-16,10,0-12,Female,Growth Checkup,Pediatrics,4,2,Medicaid,Home,No,Patient presented with growth checkup; advised rest and follow-up as needed.
+52,"Nashville, TN",2023-11-30,2023-11-30,84,61+,Male,Routine Cleaning,Dental,1,0,Private,Home,No,Routine visit for routine cleaning; no complications noted.
+53,"Phoenix, AZ",2023-02-28,2023-03-01,15,13-24,Other,Mild Fever,Pediatrics,4,1,Medicaid,Home - Follow-up Advised,No,Patient presented with mild fever; advised rest and follow-up as needed.
+54,"Atlanta, GA",2023-01-14,2023-01-16,3,0-12,Other,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home,No,Routine visit for vaccination visit; no complications noted.
+55,"Houston, TX",2023-11-04,2023-11-04,39,25-40,Other,Minor Headache,General Medicine,1,0,Medicaid,Home - Follow-up Advised,No,"Mild case of minor headache; standard care provided, patient discharged same day."
+56,"Portland, OR",2023-08-10,2023-08-12,63,61+,Male,Allergy,General Medicine,4,2,Medicare,Home - Follow-up Advised,No,"Mild case of allergy; standard care provided, patient discharged same day."
+57,"Seattle, WA",2023-10-31,2023-11-02,60,41-60,Female,Hearing Checkup,ENT,3,2,Medicare,Home,No,Routine visit for hearing checkup; no complications noted.
+58,"Dallas, TX",2023-09-11,2023-09-13,37,25-40,Male,General Consultation,Gynecology,2,2,Self-Pay,Home,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+59,"Seattle, WA",2023-01-06,2023-01-06,36,25-40,Other,Gum Checkup,Dental,2,0,Private,Home,No,Routine visit for gum checkup; no complications noted.
+60,"Atlanta, GA",2023-09-09,2023-09-12,83,61+,Other,Minor Acne,Dermatology,1,3,Private,Home - Follow-up Advised,No,Routine visit for minor acne; no complications noted.
+61,"Seattle, WA",2023-10-11,2023-10-11,48,41-60,Female,Gum Checkup,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+62,"Seattle, WA",2023-04-09,2023-04-11,30,25-40,Male,Tooth Sensitivity,Dental,1,2,Medicare,Home,No,"Mild case of tooth sensitivity; standard care provided, patient discharged same day."
+63,"Portland, OR",2023-06-01,2023-06-02,13,13-24,Male,Routine Skin Checkup,Dermatology,3,1,Medicare,Home - Follow-up Advised,No,Routine visit for routine skin checkup; no complications noted.
+64,"Seattle, WA",2023-05-30,2023-05-31,7,0-12,Other,Dental Cavity,Dental,4,1,Private,Home,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+65,"Phoenix, AZ",2023-05-10,2023-05-13,27,25-40,Male,Mild Cramps,Gynecology,1,3,Private,Home - Follow-up Advised,No,Patient presented with mild cramps; advised rest and follow-up as needed.
+66,"Seattle, WA",2023-05-08,2023-05-08,9,0-12,Male,Mild Fever,Pediatrics,4,0,Medicare,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+67,"Houston, TX",2023-11-14,2023-11-14,40,25-40,Other,Hearing Checkup,ENT,1,0,Medicare,Home,No,Routine visit for hearing checkup; no complications noted.
+68,"Dallas, TX",2023-01-02,2023-01-05,2,0-12,Male,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+69,"Columbus, OH",2023-04-30,2023-05-02,10,0-12,Other,Minor Acne,Dermatology,2,2,Self-Pay,Home,No,Routine visit for minor acne; no complications noted.
+70,"Atlanta, GA",2023-03-26,2023-03-26,10,0-12,Male,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,"Mild case of routine cleaning; standard care provided, patient discharged same day."
+71,"Atlanta, GA",2023-10-04,2023-10-07,35,25-40,Other,Minor Acne,Dermatology,4,3,Private,Home,No,"Mild case of minor acne; standard care provided, patient discharged same day."
+72,"Columbus, OH",2023-04-28,2023-04-28,4,0-12,Male,Mild Sinus Congestion,ENT,3,0,Private,Home,No,"Mild Sinus Congestion evaluated; patient responded well to care, sent home with advice."
+73,"Austin, TX",2023-11-22,2023-11-22,75,61+,Female,Routine Cleaning,Dental,4,0,Private,Home - Follow-up Advised,No,"Mild case of routine cleaning; standard care provided, patient discharged same day."
+74,"Austin, TX",2023-07-30,2023-08-02,21,13-24,Female,Mild Skin Rash,Dermatology,3,3,Self-Pay,Home,No,"Mild case of mild skin rash; standard care provided, patient discharged same day."
+75,"Phoenix, AZ",2023-01-01,2023-01-04,52,41-60,Other,Dental Cavity,Dental,4,3,Private,Home,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+76,"Columbus, OH",2023-05-17,2023-05-18,7,0-12,Male,Minor Acne,Dermatology,3,1,Self-Pay,Home - Follow-up Advised,No,Routine visit for minor acne; no complications noted.
+77,"Houston, TX",2023-01-08,2023-01-11,40,25-40,Other,Allergy,Dermatology,1,3,Medicare,Home,No,Routine visit for allergy; no complications noted.
+78,"New York, NY",2023-05-20,2023-05-23,48,41-60,Other,Mild Cramps,Gynecology,4,3,Self-Pay,Home,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+79,"Dallas, TX",2023-05-22,2023-05-25,4,0-12,Male,Ear Infection,Pediatrics,3,3,Medicaid,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+80,"Louisville, KY",2023-06-20,2023-06-23,15,13-24,Female,Growth Checkup,Pediatrics,4,3,Medicaid,Home,Yes,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+81,"New York, NY",2023-08-31,2023-09-03,1,0-12,Female,Growth Checkup,Pediatrics,4,3,Medicare,Home - Follow-up Advised,Yes,"Mild case of growth checkup; standard care provided, patient discharged same day."
+82,"Boston, MA",2023-08-22,2023-08-22,13,13-24,Other,Allergy,General Medicine,2,0,Self-Pay,Home,No,"Mild case of allergy; standard care provided, patient discharged same day."
+83,"Miami, FL",2023-02-11,2023-02-11,51,41-60,Other,Gum Checkup,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,"Gum Checkup evaluated; patient responded well to care, sent home with advice."
+84,"Boston, MA",2023-05-01,2023-05-03,80,61+,Male,Ear Infection,ENT,2,2,Private,Home - Follow-up Advised,Yes,Patient presented with ear infection; advised rest and follow-up as needed.
+85,"Denver, CO",2023-01-24,2023-01-24,35,25-40,Male,Prenatal Checkup,Gynecology,3,0,Private,Home - Follow-up Advised,No,Routine visit for prenatal checkup; no complications noted.
+86,"Denver, CO",2023-12-16,2023-12-17,13,13-24,Other,Ear Infection,Pediatrics,2,1,Medicare,Home,No,Routine visit for ear infection; no complications noted.
+87,"Miami, FL",2023-11-23,2023-11-23,30,25-40,Female,Prenatal Checkup,Gynecology,3,0,Self-Pay,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+88,"Seattle, WA",2023-08-15,2023-08-15,21,13-24,Male,Gum Checkup,Dental,3,0,Medicaid,Home - Follow-up Advised,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+89,"Chicago, IL",2023-05-02,2023-05-05,15,13-24,Male,Growth Checkup,Pediatrics,3,3,Medicaid,Home - Follow-up Advised,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+90,"Louisville, KY",2023-01-26,2023-01-29,73,61+,Other,Dental Cavity,Dental,3,3,Medicare,Home - Follow-up Advised,No,"Mild case of dental cavity; standard care provided, patient discharged same day."
+91,"Atlanta, GA",2023-11-18,2023-11-18,81,61+,Male,Allergy,Dermatology,3,0,Self-Pay,Home,No,Routine visit for allergy; no complications noted.
+92,"Miami, FL",2023-08-01,2023-08-02,42,41-60,Other,Mild Fever,General Medicine,2,1,Medicare,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+93,"Louisville, KY",2023-06-23,2023-06-23,15,13-24,Female,Vaccination Visit,Pediatrics,4,0,Private,Home,No,"Vaccination Visit evaluated; patient responded well to care, sent home with advice."
+94,"Columbus, OH",2023-01-08,2023-01-10,12,0-12,Female,Mild Sinus Congestion,ENT,1,2,Self-Pay,Home - Follow-up Advised,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+95,"Louisville, KY",2023-02-25,2023-02-26,82,61+,Female,Hearing Checkup,ENT,4,1,Private,Home - Follow-up Advised,No,Patient presented with hearing checkup; advised rest and follow-up as needed.
+96,"Seattle, WA",2023-07-29,2023-07-29,39,25-40,Other,Minor Acne,Dermatology,2,0,Private,Home,No,Patient presented with minor acne; advised rest and follow-up as needed.
+97,"Columbus, OH",2023-07-18,2023-07-21,69,61+,Male,Seasonal Flu,General Medicine,3,3,Self-Pay,Home,No,Patient presented with seasonal flu; advised rest and follow-up as needed.
+98,"Chicago, IL",2023-12-20,2023-12-22,33,25-40,Male,General Consultation,Gynecology,2,2,Self-Pay,Home - Follow-up Advised,Yes,"Mild case of general consultation; standard care provided, patient discharged same day."
+99,"Houston, TX",2023-11-27,2023-11-29,48,41-60,Other,Minor Headache,General Medicine,1,2,Self-Pay,Home - Follow-up Advised,No,"Minor Headache evaluated; patient responded well to care, sent home with advice."
+100,"Boston, MA",2023-11-24,2023-11-24,28,25-40,Other,Minor Headache,General Medicine,1,0,Medicaid,Home,Yes,Routine visit for minor headache; no complications noted.
+101,"Phoenix, AZ",2023-04-21,2023-04-21,27,25-40,Other,Routine Checkup,General Medicine,2,0,Medicaid,Home,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+102,"Austin, TX",2023-05-09,2023-05-09,17,13-24,Other,Routine Cleaning,Dental,2,0,Private,Home,No,Routine visit for routine cleaning; no complications noted.
+103,"Seattle, WA",2023-05-16,2023-05-16,3,0-12,Male,Mild Sinus Congestion,ENT,2,0,Self-Pay,Home,No,"Mild Sinus Congestion evaluated; patient responded well to care, sent home with advice."
+104,"Nashville, TN",2023-08-20,2023-08-20,76,61+,Male,Gum Checkup,Dental,2,0,Private,Home - Follow-up Advised,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+105,"New York, NY",2023-02-25,2023-02-28,43,41-60,Other,General Consultation,Gynecology,4,3,Private,Home,No,Patient presented with general consultation; advised rest and follow-up as needed.
+106,"Houston, TX",2023-11-02,2023-11-04,10,0-12,Female,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home,No,Routine visit for vaccination visit; no complications noted.
+107,"Austin, TX",2023-06-23,2023-06-26,30,25-40,Female,General Consultation,Gynecology,4,3,Self-Pay,Home,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+108,"Atlanta, GA",2023-02-16,2023-02-16,61,61+,Male,Routine Cleaning,Dental,1,0,Private,Home - Follow-up Advised,No,"Mild case of routine cleaning; standard care provided, patient discharged same day."
+109,"Boston, MA",2023-10-15,2023-10-17,1,0-12,Other,Ear Infection,Pediatrics,1,2,Self-Pay,Home - Follow-up Advised,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+110,"Louisville, KY",2023-06-09,2023-06-11,37,25-40,Other,Mild Skin Rash,Dermatology,1,2,Medicare,Home,No,Patient presented with mild skin rash; advised rest and follow-up as needed.
+111,"Columbus, OH",2023-05-23,2023-05-23,48,41-60,Male,Gum Checkup,Dental,2,0,Self-Pay,Home,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+112,"Phoenix, AZ",2023-06-08,2023-06-10,35,25-40,Other,Seasonal Flu,General Medicine,3,2,Private,Home,No,"Seasonal Flu evaluated; patient responded well to care, sent home with advice."
+113,"Austin, TX",2023-02-16,2023-02-17,82,61+,Male,Seasonal Flu,General Medicine,4,1,Self-Pay,Home - Follow-up Advised,No,"Mild case of seasonal flu; standard care provided, patient discharged same day."
+114,"Dallas, TX",2023-02-13,2023-02-13,73,61+,Other,Routine Skin Checkup,Dermatology,2,0,Medicare,Home,No,"Routine Skin Checkup evaluated; patient responded well to care, sent home with advice."
+115,"Houston, TX",2023-08-15,2023-08-18,63,61+,Other,Minor Acne,Dermatology,3,3,Medicare,Home,No,"Mild case of minor acne; standard care provided, patient discharged same day."
+116,"Dallas, TX",2023-06-07,2023-06-07,68,61+,Other,Minor Acne,Dermatology,2,0,Self-Pay,Home,No,Routine visit for minor acne; no complications noted.
+117,"Portland, OR",2023-03-03,2023-03-03,9,0-12,Female,Vaccination Visit,Pediatrics,4,0,Self-Pay,Home,No,Routine visit for vaccination visit; no complications noted.
+118,"Phoenix, AZ",2023-01-22,2023-01-25,10,0-12,Female,Mild Sinus Congestion,ENT,1,3,Self-Pay,Home,No,"Mild Sinus Congestion evaluated; patient responded well to care, sent home with advice."
+119,"Phoenix, AZ",2023-05-29,2023-05-29,82,61+,Female,Hearing Checkup,ENT,4,0,Private,Home - Follow-up Advised,No,"Hearing Checkup evaluated; patient responded well to care, sent home with advice."
+120,"Dallas, TX",2023-02-24,2023-02-25,12,0-12,Female,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+121,"Chicago, IL",2023-09-19,2023-09-19,5,0-12,Male,Vaccination Visit,Pediatrics,2,0,Medicaid,Home - Follow-up Advised,No,Routine visit for vaccination visit; no complications noted.
+122,"Columbus, OH",2023-04-12,2023-04-13,4,0-12,Female,Common Cold,Pediatrics,2,1,Private,Home,Yes,"Common Cold evaluated; patient responded well to care, sent home with advice."
+123,"Seattle, WA",2023-11-22,2023-11-24,52,41-60,Other,General Consultation,Gynecology,3,2,Medicare,Home - Follow-up Advised,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+124,"Nashville, TN",2023-09-17,2023-09-17,8,0-12,Female,Gum Checkup,Dental,1,0,Medicaid,Home - Follow-up Advised,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+125,"Phoenix, AZ",2023-11-11,2023-11-14,83,61+,Male,Dental Cavity,Dental,4,3,Private,Home - Follow-up Advised,No,Routine visit for dental cavity; no complications noted.
+126,"Chicago, IL",2023-03-19,2023-03-19,61,61+,Other,Gum Checkup,Dental,1,0,Self-Pay,Home,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+127,"Phoenix, AZ",2023-03-30,2023-03-30,65,61+,Other,Mild Skin Rash,Dermatology,2,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for mild skin rash; no complications noted.
+128,"Portland, OR",2023-07-29,2023-07-31,37,25-40,Female,Tooth Sensitivity,Dental,1,2,Medicaid,Home,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+129,"Columbus, OH",2023-03-18,2023-03-20,85,61+,Other,Tooth Sensitivity,Dental,1,2,Medicare,Home - Follow-up Advised,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+130,"Denver, CO",2023-10-14,2023-10-17,2,0-12,Female,Ear Infection,Pediatrics,3,3,Medicare,Home,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+131,"New York, NY",2023-04-20,2023-04-22,40,25-40,Male,Mild Fever,General Medicine,4,2,Medicare,Home,Yes,Patient presented with mild fever; advised rest and follow-up as needed.
+132,"New York, NY",2023-09-27,2023-09-27,65,61+,Other,Dental Cavity,Dental,3,0,Medicare,Home - Follow-up Advised,No,Routine visit for dental cavity; no complications noted.
+133,"Louisville, KY",2023-07-06,2023-07-07,6,0-12,Female,Minor Acne,Dermatology,4,1,Medicaid,Home - Follow-up Advised,No,"Mild case of minor acne; standard care provided, patient discharged same day."
+134,"Portland, OR",2023-10-20,2023-10-20,39,25-40,Other,Prenatal Checkup,Gynecology,4,0,Self-Pay,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+135,"Boston, MA",2023-01-27,2023-01-30,4,0-12,Female,Mild Fever,Pediatrics,3,3,Private,Home,No,Routine visit for mild fever; no complications noted.
+136,"Miami, FL",2023-08-12,2023-08-12,66,61+,Male,Wisdom Tooth Checkup,Dental,1,0,Medicare,Home - Follow-up Advised,No,Patient presented with wisdom tooth checkup; advised rest and follow-up as needed.
+137,"Nashville, TN",2023-07-11,2023-07-11,41,41-60,Other,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+138,"New York, NY",2023-03-16,2023-03-17,84,61+,Female,Minor Headache,General Medicine,1,1,Medicaid,Home - Follow-up Advised,No,"Minor Headache evaluated; patient responded well to care, sent home with advice."
+139,"Dallas, TX",2023-05-12,2023-05-12,21,13-24,Male,Routine Checkup,Gynecology,2,0,Medicare,Home - Follow-up Advised,No,Routine visit for routine checkup; no complications noted.
+140,"Nashville, TN",2023-08-03,2023-08-06,7,0-12,Male,Dental Cavity,Dental,1,3,Private,Home - Follow-up Advised,No,Routine visit for dental cavity; no complications noted.
+141,"Houston, TX",2023-01-01,2023-01-03,38,25-40,Female,Allergy,Dermatology,2,2,Self-Pay,Home,No,"Mild case of allergy; standard care provided, patient discharged same day."
+142,"Denver, CO",2023-09-17,2023-09-17,70,61+,Other,Routine Checkup,General Medicine,1,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+143,"Portland, OR",2023-06-26,2023-06-27,46,41-60,Male,Dental Cavity,Dental,1,1,Medicaid,Home,No,"Mild case of dental cavity; standard care provided, patient discharged same day."
+144,"Louisville, KY",2023-09-03,2023-09-04,60,41-60,Other,Allergy,Dermatology,2,1,Private,Home - Follow-up Advised,No,Patient presented with allergy; advised rest and follow-up as needed.
+145,"Louisville, KY",2023-09-21,2023-09-24,10,0-12,Female,Common Cold,Pediatrics,4,3,Medicaid,Home,No,"Mild case of common cold; standard care provided, patient discharged same day."
+146,"Miami, FL",2023-05-20,2023-05-20,84,61+,Female,Dental Cavity,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+147,"Houston, TX",2023-09-12,2023-09-12,64,61+,Other,Routine Cleaning,Dental,3,0,Medicaid,Home,No,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+148,"Phoenix, AZ",2023-06-14,2023-06-14,70,61+,Female,Sore Throat,ENT,1,0,Medicaid,Home - Follow-up Advised,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+149,"Columbus, OH",2023-01-22,2023-01-24,11,0-12,Female,Growth Checkup,Pediatrics,4,2,Medicaid,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+150,"Boston, MA",2023-03-15,2023-03-15,21,13-24,Male,Gum Checkup,Dental,4,0,Private,Home,No,"Mild case of gum checkup; standard care provided, patient discharged same day."
+151,"Boston, MA",2023-11-06,2023-11-06,73,61+,Male,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,Patient presented with wisdom tooth checkup; advised rest and follow-up as needed.
+152,"New York, NY",2023-07-23,2023-07-25,68,61+,Female,Sore Throat,ENT,3,2,Medicare,Home,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+153,"Seattle, WA",2023-05-15,2023-05-17,72,61+,Male,Hearing Checkup,ENT,4,2,Medicare,Home - Follow-up Advised,No,Routine visit for hearing checkup; no complications noted.
+154,"Portland, OR",2023-03-30,2023-04-02,10,0-12,Female,Seasonal Flu,General Medicine,1,3,Medicaid,Home - Follow-up Advised,No,"Mild case of seasonal flu; standard care provided, patient discharged same day."
+155,"Louisville, KY",2023-07-05,2023-07-05,82,61+,Male,Routine Cleaning,Dental,2,0,Private,Home,No,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+156,"Atlanta, GA",2023-07-08,2023-07-11,71,61+,Other,Mild Fever,General Medicine,2,3,Private,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+157,"Portland, OR",2023-02-07,2023-02-08,53,41-60,Other,Hearing Checkup,ENT,3,1,Private,Home - Follow-up Advised,No,"Mild case of hearing checkup; standard care provided, patient discharged same day."
+158,"Austin, TX",2023-08-10,2023-08-10,5,0-12,Male,Ear Infection,Pediatrics,1,0,Medicare,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+159,"Phoenix, AZ",2023-05-09,2023-05-09,37,25-40,Male,Gum Checkup,Dental,2,0,Medicaid,Home,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+160,"Columbus, OH",2023-03-20,2023-03-21,76,61+,Other,Sore Throat,ENT,3,1,Private,Home,No,"Mild case of sore throat; standard care provided, patient discharged same day."
+161,"Boston, MA",2023-11-13,2023-11-13,74,61+,Female,Allergy,Dermatology,4,0,Medicaid,Home - Follow-up Advised,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+162,"Louisville, KY",2023-01-31,2023-01-31,10,0-12,Other,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+163,"Houston, TX",2023-06-13,2023-06-15,41,41-60,Other,Sore Throat,ENT,4,2,Medicare,Home - Follow-up Advised,No,"Mild case of sore throat; standard care provided, patient discharged same day."
+164,"Denver, CO",2023-08-19,2023-08-20,3,0-12,Female,Growth Checkup,Pediatrics,2,1,Private,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+165,"Dallas, TX",2023-06-10,2023-06-11,10,0-12,Other,Mild Fever,Pediatrics,2,1,Self-Pay,Home - Follow-up Advised,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+166,"Seattle, WA",2023-08-23,2023-08-24,51,41-60,Other,Common Cold,General Medicine,2,1,Medicaid,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+167,"Austin, TX",2023-08-09,2023-08-09,2,0-12,Male,Gum Checkup,Dental,2,0,Medicaid,Home - Follow-up Advised,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+168,"Seattle, WA",2023-04-10,2023-04-10,52,41-60,Other,Routine Checkup,Gynecology,3,0,Medicaid,Home,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+169,"Portland, OR",2023-07-21,2023-07-23,17,13-24,Male,Ear Infection,ENT,3,2,Medicaid,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+170,"Portland, OR",2023-03-12,2023-03-14,6,0-12,Male,Ear Infection,ENT,4,2,Self-Pay,Home,No,Routine visit for ear infection; no complications noted.
+171,"Dallas, TX",2023-07-21,2023-07-21,41,41-60,Male,Gum Checkup,Dental,3,0,Medicaid,Home - Follow-up Advised,No,"Gum Checkup evaluated; patient responded well to care, sent home with advice."
+172,"Columbus, OH",2023-02-26,2023-03-01,43,41-60,Other,Mild Fever,General Medicine,3,3,Private,Home - Follow-up Advised,No,Routine visit for mild fever; no complications noted.
+173,"Atlanta, GA",2023-03-29,2023-04-01,75,61+,Female,Mild Skin Rash,Dermatology,2,3,Medicare,Home,No,Patient presented with mild skin rash; advised rest and follow-up as needed.
+174,"Phoenix, AZ",2023-08-03,2023-08-04,14,13-24,Female,Common Cold,Pediatrics,4,1,Medicare,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+175,"Seattle, WA",2023-04-17,2023-04-19,18,13-24,Other,Mild Skin Rash,Dermatology,4,2,Self-Pay,Home - Follow-up Advised,Yes,"Mild case of mild skin rash; standard care provided, patient discharged same day."
+176,"Louisville, KY",2023-05-16,2023-05-19,83,61+,Other,Mild Sinus Congestion,ENT,2,3,Medicare,Home - Follow-up Advised,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+177,"Columbus, OH",2023-09-03,2023-09-03,63,61+,Female,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+178,"Atlanta, GA",2023-01-22,2023-01-24,25,25-40,Female,Mild Cramps,Gynecology,1,2,Medicaid,Home - Follow-up Advised,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+179,"Columbus, OH",2023-12-23,2023-12-25,8,0-12,Other,Mild Fever,Pediatrics,2,2,Private,Home,No,Routine visit for mild fever; no complications noted.
+180,"Portland, OR",2023-07-31,2023-08-02,7,0-12,Male,Allergy,Dermatology,4,2,Private,Home,No,Routine visit for allergy; no complications noted.
+181,"Houston, TX",2023-04-13,2023-04-15,46,41-60,Other,General Consultation,Gynecology,3,2,Medicaid,Home,No,Routine visit for general consultation; no complications noted.
+182,"Chicago, IL",2023-04-01,2023-04-01,23,13-24,Female,Ear Infection,ENT,4,0,Self-Pay,Home,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+183,"Portland, OR",2023-11-05,2023-11-05,39,25-40,Other,Common Cold,General Medicine,3,0,Medicaid,Home - Follow-up Advised,Yes,"Common Cold evaluated; patient responded well to care, sent home with advice."
+184,"Atlanta, GA",2023-04-09,2023-04-09,14,13-24,Female,Ear Infection,Pediatrics,3,0,Medicare,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+185,"Houston, TX",2023-10-18,2023-10-19,44,41-60,Female,Minor Headache,General Medicine,2,1,Self-Pay,Home - Follow-up Advised,No,"Minor Headache evaluated; patient responded well to care, sent home with advice."
+186,"Seattle, WA",2023-09-02,2023-09-04,24,13-24,Male,Mild Skin Rash,Dermatology,2,2,Private,Home - Follow-up Advised,No,"Mild case of mild skin rash; standard care provided, patient discharged same day."
+187,"Houston, TX",2023-10-21,2023-10-21,75,61+,Other,Tooth Sensitivity,Dental,3,0,Medicaid,Home,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+188,"Louisville, KY",2023-09-15,2023-09-15,52,41-60,Other,Routine Cleaning,Dental,3,0,Private,Home - Follow-up Advised,No,Routine visit for routine cleaning; no complications noted.
+189,"Columbus, OH",2023-11-07,2023-11-09,4,0-12,Female,Growth Checkup,Pediatrics,4,2,Self-Pay,Home,No,Patient presented with growth checkup; advised rest and follow-up as needed.
+190,"New York, NY",2023-07-05,2023-07-05,68,61+,Other,Hearing Checkup,ENT,1,0,Private,Home,No,Routine visit for hearing checkup; no complications noted.
+191,"Seattle, WA",2023-12-15,2023-12-15,57,41-60,Male,Gum Checkup,Dental,2,0,Self-Pay,Home,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+192,"Denver, CO",2023-08-22,2023-08-22,48,41-60,Female,Prenatal Checkup,Gynecology,1,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of prenatal checkup; standard care provided, patient discharged same day."
+193,"Nashville, TN",2023-02-07,2023-02-07,28,25-40,Other,Minor Headache,General Medicine,4,0,Medicaid,Home,No,Patient presented with minor headache; advised rest and follow-up as needed.
+194,"Denver, CO",2023-04-03,2023-04-03,34,25-40,Female,Routine Checkup,Gynecology,2,0,Self-Pay,Home - Follow-up Advised,Yes,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+195,"Denver, CO",2023-12-05,2023-12-06,21,13-24,Other,General Consultation,Gynecology,3,1,Private,Home,Yes,Routine visit for general consultation; no complications noted.
+196,"Austin, TX",2023-06-02,2023-06-05,1,0-12,Male,Allergy,Dermatology,4,3,Self-Pay,Home,No,Routine visit for allergy; no complications noted.
+197,"Houston, TX",2023-12-05,2023-12-05,15,13-24,Male,Routine Cleaning,Dental,4,0,Private,Home,No,Patient presented with routine cleaning; advised rest and follow-up as needed.
+198,"Boston, MA",2023-01-23,2023-01-23,31,25-40,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+199,"Columbus, OH",2023-10-22,2023-10-24,9,0-12,Male,Ear Infection,Pediatrics,3,2,Medicare,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+200,"Columbus, OH",2023-10-13,2023-10-14,33,25-40,Male,Mild Cramps,Gynecology,4,1,Self-Pay,Home,Yes,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+201,"Louisville, KY",2023-03-18,2023-03-20,54,41-60,Female,Mild Sinus Congestion,ENT,4,2,Medicare,Home - Follow-up Advised,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+202,"Louisville, KY",2023-10-15,2023-10-18,60,41-60,Male,Allergy,Dermatology,4,3,Medicare,Home - Follow-up Advised,No,"Mild case of allergy; standard care provided, patient discharged same day."
+203,"Phoenix, AZ",2023-02-17,2023-02-18,58,41-60,Female,Mild Skin Rash,Dermatology,1,1,Medicaid,Home - Follow-up Advised,No,Patient presented with mild skin rash; advised rest and follow-up as needed.
+204,"Miami, FL",2023-12-10,2023-12-11,76,61+,Other,Seasonal Flu,General Medicine,4,1,Medicare,Home - Follow-up Advised,No,Patient presented with seasonal flu; advised rest and follow-up as needed.
+205,"Boston, MA",2023-09-03,2023-09-04,3,0-12,Other,Mild Fever,Pediatrics,2,1,Self-Pay,Home,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+206,"Boston, MA",2023-07-03,2023-07-05,50,41-60,Other,General Consultation,Gynecology,3,2,Medicaid,Home - Follow-up Advised,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+207,"Portland, OR",2023-07-31,2023-07-31,48,41-60,Female,Routine Cleaning,Dental,1,0,Medicare,Home,No,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+208,"Columbus, OH",2023-04-28,2023-04-28,26,25-40,Female,Routine Cleaning,Dental,4,0,Medicare,Home - Follow-up Advised,No,"Mild case of routine cleaning; standard care provided, patient discharged same day."
+209,"Atlanta, GA",2023-09-09,2023-09-09,83,61+,Other,Wisdom Tooth Checkup,Dental,4,0,Medicare,Home - Follow-up Advised,No,"Wisdom Tooth Checkup evaluated; patient responded well to care, sent home with advice."
+210,"Columbus, OH",2023-01-18,2023-01-18,1,0-12,Other,Ear Infection,Pediatrics,1,0,Private,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+211,"Nashville, TN",2023-04-22,2023-04-25,20,13-24,Male,Minor Headache,General Medicine,3,3,Private,Home - Follow-up Advised,No,Patient presented with minor headache; advised rest and follow-up as needed.
+212,"Miami, FL",2023-09-29,2023-10-01,2,0-12,Male,Hearing Checkup,ENT,3,2,Private,Home - Follow-up Advised,No,Routine visit for hearing checkup; no complications noted.
+213,"Houston, TX",2023-05-04,2023-05-05,68,61+,Male,Common Cold,General Medicine,3,1,Medicaid,Home - Follow-up Advised,No,"Mild case of common cold; standard care provided, patient discharged same day."
+214,"Denver, CO",2023-12-23,2023-12-24,52,41-60,Male,General Consultation,Gynecology,3,1,Private,Home,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+215,"Austin, TX",2023-01-05,2023-01-06,8,0-12,Other,Hearing Checkup,ENT,1,1,Self-Pay,Home - Follow-up Advised,No,Patient presented with hearing checkup; advised rest and follow-up as needed.
+216,"Dallas, TX",2023-12-21,2023-12-24,30,25-40,Male,Ear Infection,ENT,3,3,Private,Home,No,Patient presented with ear infection; advised rest and follow-up as needed.
+217,"Louisville, KY",2023-10-28,2023-10-29,0,0-12,Male,Vaccination Visit,Pediatrics,4,1,Private,Home - Follow-up Advised,No,"Vaccination Visit evaluated; patient responded well to care, sent home with advice."
+218,"Chicago, IL",2023-03-13,2023-03-13,50,41-60,Other,Routine Skin Checkup,Dermatology,3,0,Private,Home,No,Patient presented with routine skin checkup; advised rest and follow-up as needed.
+219,"Seattle, WA",2023-07-23,2023-07-23,79,61+,Other,Gum Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,"Gum Checkup evaluated; patient responded well to care, sent home with advice."
+220,"Houston, TX",2023-04-06,2023-04-09,12,0-12,Female,Vaccination Visit,Pediatrics,1,3,Medicaid,Home,No,"Mild case of vaccination visit; standard care provided, patient discharged same day."
+221,"Dallas, TX",2023-07-19,2023-07-21,4,0-12,Other,Growth Checkup,Pediatrics,3,2,Private,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+222,"Houston, TX",2023-02-14,2023-02-15,14,13-24,Male,Tooth Sensitivity,Dental,4,1,Self-Pay,Home - Follow-up Advised,No,"Mild case of tooth sensitivity; standard care provided, patient discharged same day."
+223,"Houston, TX",2023-06-16,2023-06-19,77,61+,Other,Ear Infection,ENT,1,3,Medicaid,Home - Follow-up Advised,No,Routine visit for ear infection; no complications noted.
+224,"New York, NY",2023-03-13,2023-03-15,49,41-60,Male,Sore Throat,ENT,3,2,Medicaid,Home - Follow-up Advised,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+225,"Seattle, WA",2023-02-09,2023-02-09,39,25-40,Female,Wisdom Tooth Checkup,Dental,3,0,Medicaid,Home,No,Routine visit for wisdom tooth checkup; no complications noted.
+226,"Austin, TX",2023-01-04,2023-01-04,24,13-24,Female,Routine Checkup,Gynecology,4,0,Medicaid,Home - Follow-up Advised,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+227,"New York, NY",2023-03-11,2023-03-11,84,61+,Other,Wisdom Tooth Checkup,Dental,3,0,Medicaid,Home,No,"Wisdom Tooth Checkup evaluated; patient responded well to care, sent home with advice."
+228,"Denver, CO",2023-10-22,2023-10-23,82,61+,Female,Tooth Sensitivity,Dental,3,1,Self-Pay,Home - Follow-up Advised,No,"Mild case of tooth sensitivity; standard care provided, patient discharged same day."
+229,"Louisville, KY",2023-10-07,2023-10-07,26,25-40,Other,Routine Checkup,General Medicine,2,0,Private,Home - Follow-up Advised,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+230,"Atlanta, GA",2023-09-13,2023-09-14,53,41-60,Other,Dental Cavity,Dental,3,1,Medicare,Home - Follow-up Advised,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+231,"Austin, TX",2023-09-03,2023-09-03,44,41-60,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+232,"Denver, CO",2023-07-01,2023-07-02,85,61+,Other,Seasonal Flu,General Medicine,1,1,Self-Pay,Home - Follow-up Advised,Yes,Patient presented with seasonal flu; advised rest and follow-up as needed.
+233,"Columbus, OH",2023-09-19,2023-09-20,34,25-40,Male,Common Cold,General Medicine,4,1,Medicaid,Home - Follow-up Advised,No,Routine visit for common cold; no complications noted.
+234,"Austin, TX",2023-06-01,2023-06-04,62,61+,Male,Dental Cavity,Dental,1,3,Private,Home,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+235,"Nashville, TN",2023-09-01,2023-09-01,15,13-24,Female,Ear Infection,Pediatrics,4,0,Self-Pay,Home - Follow-up Advised,No,Patient presented with ear infection; advised rest and follow-up as needed.
+236,"Denver, CO",2023-12-13,2023-12-14,83,61+,Male,Mild Fever,General Medicine,2,1,Medicare,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+237,"Denver, CO",2023-11-24,2023-11-27,5,0-12,Male,Growth Checkup,Pediatrics,4,3,Private,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+238,"Seattle, WA",2023-05-23,2023-05-23,28,25-40,Male,Minor Headache,General Medicine,1,0,Medicare,Home - Follow-up Advised,No,Patient presented with minor headache; advised rest and follow-up as needed.
+239,"Chicago, IL",2023-06-10,2023-06-10,68,61+,Other,Wisdom Tooth Checkup,Dental,4,0,Self-Pay,Home,No,"Wisdom Tooth Checkup evaluated; patient responded well to care, sent home with advice."
+240,"Houston, TX",2023-10-30,2023-10-30,39,25-40,Other,Sore Throat,ENT,2,0,Medicaid,Home,No,Routine visit for sore throat; no complications noted.
+241,"Columbus, OH",2023-08-03,2023-08-03,66,61+,Female,Routine Cleaning,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for routine cleaning; no complications noted.
+242,"Nashville, TN",2023-03-13,2023-03-14,63,61+,Female,Sore Throat,ENT,3,1,Self-Pay,Home,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+243,"Seattle, WA",2023-09-16,2023-09-19,12,0-12,Other,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+244,"Seattle, WA",2023-05-30,2023-05-30,0,0-12,Male,Common Cold,Pediatrics,3,0,Medicare,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+245,"Houston, TX",2023-05-18,2023-05-20,74,61+,Male,Ear Infection,ENT,1,2,Self-Pay,Home,Yes,Routine visit for ear infection; no complications noted.
+246,"Atlanta, GA",2023-06-28,2023-06-28,58,41-60,Female,Dental Cavity,Dental,4,0,Private,Home,No,"Mild case of dental cavity; standard care provided, patient discharged same day."
+247,"Phoenix, AZ",2023-03-13,2023-03-14,22,13-24,Other,Minor Acne,Dermatology,2,1,Private,Home - Follow-up Advised,No,Routine visit for minor acne; no complications noted.
+248,"Chicago, IL",2023-05-17,2023-05-17,38,25-40,Other,Tooth Sensitivity,Dental,2,0,Self-Pay,Home,Yes,Routine visit for tooth sensitivity; no complications noted.
+249,"Dallas, TX",2023-06-14,2023-06-15,32,25-40,Male,Allergy,Dermatology,4,1,Self-Pay,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+250,"Austin, TX",2023-02-17,2023-02-20,20,13-24,Other,General Consultation,Gynecology,3,3,Medicaid,Home - Follow-up Advised,Yes,Patient presented with general consultation; advised rest and follow-up as needed.
+251,"Chicago, IL",2023-12-07,2023-12-09,59,41-60,Other,Mild Skin Rash,Dermatology,1,2,Self-Pay,Home,Yes,Routine visit for mild skin rash; no complications noted.
+252,"Columbus, OH",2023-06-22,2023-06-23,36,25-40,Female,Mild Cramps,Gynecology,4,1,Medicaid,Home,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+253,"Dallas, TX",2023-08-22,2023-08-22,21,13-24,Female,Common Cold,General Medicine,4,0,Medicare,Home,No,Routine visit for common cold; no complications noted.
+254,"Dallas, TX",2023-05-09,2023-05-09,84,61+,Female,Dental Cavity,Dental,3,0,Medicare,Home,No,Routine visit for dental cavity; no complications noted.
+255,"Portland, OR",2023-04-20,2023-04-20,22,13-24,Male,Routine Checkup,Gynecology,4,0,Private,Home,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+256,"Atlanta, GA",2023-08-05,2023-08-06,44,41-60,Male,Common Cold,General Medicine,4,1,Private,Home,No,Patient presented with common cold; advised rest and follow-up as needed.
+257,"Nashville, TN",2023-03-12,2023-03-15,48,41-60,Female,Mild Fever,General Medicine,2,3,Medicare,Home,No,Routine visit for mild fever; no complications noted.
+258,"New York, NY",2023-03-19,2023-03-22,29,25-40,Other,Mild Cramps,Gynecology,4,3,Medicare,Home,No,Patient presented with mild cramps; advised rest and follow-up as needed.
+259,"Phoenix, AZ",2023-06-11,2023-06-12,45,41-60,Female,Hearing Checkup,ENT,2,1,Medicaid,Home,No,"Mild case of hearing checkup; standard care provided, patient discharged same day."
+260,"Boston, MA",2023-04-16,2023-04-17,85,61+,Female,Mild Skin Rash,Dermatology,4,1,Medicaid,Home,No,Routine visit for mild skin rash; no complications noted.
+261,"Chicago, IL",2023-09-13,2023-09-13,23,13-24,Male,General Consultation,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+262,"Nashville, TN",2023-02-07,2023-02-07,23,13-24,Female,Gum Checkup,Dental,1,0,Private,Home,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+263,"Houston, TX",2023-08-05,2023-08-08,48,41-60,Female,Mild Cramps,Gynecology,1,3,Medicare,Home - Follow-up Advised,No,Routine visit for mild cramps; no complications noted.
+264,"Houston, TX",2023-10-28,2023-10-28,10,0-12,Female,Ear Infection,Pediatrics,3,0,Self-Pay,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+265,"Atlanta, GA",2023-01-29,2023-01-31,79,61+,Other,Allergy,General Medicine,2,2,Private,Home,No,Patient presented with allergy; advised rest and follow-up as needed.
+266,"Chicago, IL",2023-09-22,2023-09-24,11,0-12,Other,Growth Checkup,Pediatrics,2,2,Medicaid,Home,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+267,"Portland, OR",2023-08-08,2023-08-10,4,0-12,Female,Mild Skin Rash,Dermatology,1,2,Medicaid,Home,No,"Mild case of mild skin rash; standard care provided, patient discharged same day."
+268,"Portland, OR",2023-07-08,2023-07-09,73,61+,Male,Allergy,General Medicine,3,1,Private,Home,No,Patient presented with allergy; advised rest and follow-up as needed.
+269,"Chicago, IL",2023-08-30,2023-09-01,32,25-40,Male,Common Cold,General Medicine,4,2,Medicare,Home,No,Patient presented with common cold; advised rest and follow-up as needed.
+270,"Houston, TX",2023-05-08,2023-05-11,29,25-40,Female,Hearing Checkup,ENT,3,3,Medicaid,Home,No,Patient presented with hearing checkup; advised rest and follow-up as needed.
+271,"Seattle, WA",2023-02-05,2023-02-08,1,0-12,Female,Mild Fever,Pediatrics,3,3,Medicaid,Home - Follow-up Advised,No,Patient presented with mild fever; advised rest and follow-up as needed.
+272,"Seattle, WA",2023-06-05,2023-06-05,38,25-40,Other,Routine Cleaning,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for routine cleaning; no complications noted.
+273,"Nashville, TN",2023-07-29,2023-07-29,20,13-24,Male,Allergy,Dermatology,2,0,Medicaid,Home,Yes,"Allergy evaluated; patient responded well to care, sent home with advice."
+274,"New York, NY",2023-09-29,2023-09-30,14,13-24,Male,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home,Yes,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+275,"Columbus, OH",2023-07-31,2023-08-02,30,25-40,Other,Common Cold,General Medicine,4,2,Private,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+276,"Austin, TX",2023-08-11,2023-08-11,73,61+,Male,Routine Checkup,General Medicine,2,0,Medicare,Home - Follow-up Advised,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+277,"Phoenix, AZ",2023-05-20,2023-05-21,41,41-60,Female,Routine Skin Checkup,Dermatology,1,1,Medicare,Home,No,Patient presented with routine skin checkup; advised rest and follow-up as needed.
+278,"Louisville, KY",2023-08-27,2023-08-29,5,0-12,Female,Common Cold,Pediatrics,4,2,Private,Home - Follow-up Advised,Yes,"Common Cold evaluated; patient responded well to care, sent home with advice."
+279,"Chicago, IL",2023-02-16,2023-02-16,34,25-40,Male,Wisdom Tooth Checkup,Dental,2,0,Medicaid,Home,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+280,"Denver, CO",2023-07-22,2023-07-22,7,0-12,Female,Common Cold,Pediatrics,3,0,Medicaid,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+281,"Louisville, KY",2023-02-22,2023-02-23,13,13-24,Female,Sore Throat,ENT,1,1,Private,Home,No,Routine visit for sore throat; no complications noted.
+282,"Louisville, KY",2023-11-19,2023-11-19,11,0-12,Other,Growth Checkup,Pediatrics,3,0,Private,Home,Yes,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+283,"Denver, CO",2023-01-22,2023-01-25,10,0-12,Male,Common Cold,Pediatrics,1,3,Medicare,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+284,"New York, NY",2023-07-01,2023-07-02,55,41-60,Male,Allergy,General Medicine,2,1,Medicaid,Home - Follow-up Advised,No,Patient presented with allergy; advised rest and follow-up as needed.
+285,"New York, NY",2023-09-13,2023-09-16,83,61+,Female,Sore Throat,ENT,4,3,Private,Home,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+286,"Seattle, WA",2023-10-06,2023-10-06,7,0-12,Other,Ear Infection,Pediatrics,4,0,Medicaid,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+287,"Boston, MA",2023-04-03,2023-04-03,50,41-60,Female,Mild Sinus Congestion,ENT,3,0,Medicare,Home,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+288,"Dallas, TX",2023-10-27,2023-10-28,68,61+,Female,Allergy,General Medicine,2,1,Private,Home,No,Patient presented with allergy; advised rest and follow-up as needed.
+289,"Nashville, TN",2023-03-30,2023-03-31,12,0-12,Female,Ear Infection,Pediatrics,2,1,Medicaid,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+290,"Louisville, KY",2023-09-10,2023-09-12,73,61+,Male,Sore Throat,ENT,2,2,Self-Pay,Home,No,Routine visit for sore throat; no complications noted.
+291,"Miami, FL",2023-06-19,2023-06-19,62,61+,Male,Routine Checkup,General Medicine,2,0,Medicare,Home - Follow-up Advised,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+292,"Columbus, OH",2023-12-27,2023-12-28,19,13-24,Other,Common Cold,General Medicine,1,1,Medicaid,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+293,"New York, NY",2023-06-15,2023-06-16,44,41-60,Female,Ear Infection,ENT,2,1,Self-Pay,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+294,"Phoenix, AZ",2023-06-07,2023-06-09,5,0-12,Female,Ear Infection,Pediatrics,2,2,Medicare,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+295,"Houston, TX",2023-06-12,2023-06-13,24,13-24,Other,Ear Infection,ENT,1,1,Self-Pay,Home,No,Routine visit for ear infection; no complications noted.
+296,"Atlanta, GA",2023-02-15,2023-02-17,22,13-24,Other,Tooth Sensitivity,Dental,4,2,Private,Home - Follow-up Advised,No,Patient presented with tooth sensitivity; advised rest and follow-up as needed.
+297,"Miami, FL",2023-01-01,2023-01-01,14,13-24,Other,Tooth Sensitivity,Dental,4,0,Self-Pay,Home - Follow-up Advised,Yes,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+298,"Boston, MA",2023-07-12,2023-07-12,38,25-40,Other,General Consultation,Gynecology,4,0,Medicare,Home,No,Patient presented with general consultation; advised rest and follow-up as needed.
+299,"Houston, TX",2023-02-23,2023-02-23,41,41-60,Female,Dental Cavity,Dental,3,0,Medicare,Home - Follow-up Advised,No,Patient presented with dental cavity; advised rest and follow-up as needed.
+300,"Denver, CO",2023-12-27,2023-12-27,79,61+,Female,Gum Checkup,Dental,1,0,Self-Pay,Home,No,Routine visit for gum checkup; no complications noted.
+301,"Nashville, TN",2023-04-08,2023-04-11,43,41-60,Male,Common Cold,General Medicine,3,3,Medicaid,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+302,"Columbus, OH",2023-07-04,2023-07-04,20,13-24,Male,Hearing Checkup,ENT,4,0,Private,Home - Follow-up Advised,No,"Hearing Checkup evaluated; patient responded well to care, sent home with advice."
+303,"Denver, CO",2023-03-29,2023-03-31,0,0-12,Male,Common Cold,Pediatrics,1,2,Self-Pay,Home,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+304,"Seattle, WA",2023-10-06,2023-10-09,21,13-24,Other,Mild Cramps,Gynecology,2,3,Medicaid,Home - Follow-up Advised,No,Patient presented with mild cramps; advised rest and follow-up as needed.
+305,"Columbus, OH",2023-04-26,2023-04-26,60,41-60,Female,Wisdom Tooth Checkup,Dental,3,0,Private,Home,No,Patient presented with wisdom tooth checkup; advised rest and follow-up as needed.
+306,"Columbus, OH",2023-07-31,2023-08-01,45,41-60,Other,Minor Headache,General Medicine,1,1,Self-Pay,Home - Follow-up Advised,Yes,"Minor Headache evaluated; patient responded well to care, sent home with advice."
+307,"Seattle, WA",2023-02-10,2023-02-13,61,61+,Female,Sore Throat,ENT,1,3,Medicare,Home,No,Routine visit for sore throat; no complications noted.
+308,"Columbus, OH",2023-01-22,2023-01-25,6,0-12,Male,Mild Fever,Pediatrics,1,3,Self-Pay,Home,Yes,Routine visit for mild fever; no complications noted.
+309,"Portland, OR",2023-02-04,2023-02-04,41,41-60,Other,Mild Sinus Congestion,ENT,4,0,Self-Pay,Home - Follow-up Advised,No,"Mild Sinus Congestion evaluated; patient responded well to care, sent home with advice."
+310,"Phoenix, AZ",2023-09-25,2023-09-28,80,61+,Other,Minor Headache,General Medicine,1,3,Self-Pay,Home,No,Patient presented with minor headache; advised rest and follow-up as needed.
+311,"Seattle, WA",2023-10-02,2023-10-02,13,13-24,Female,Routine Checkup,General Medicine,3,0,Self-Pay,Home - Follow-up Advised,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+312,"Nashville, TN",2023-03-15,2023-03-18,36,25-40,Female,Seasonal Flu,General Medicine,1,3,Self-Pay,Home - Follow-up Advised,No,"Seasonal Flu evaluated; patient responded well to care, sent home with advice."
+313,"Louisville, KY",2023-06-05,2023-06-07,3,0-12,Female,Tooth Sensitivity,Dental,3,2,Self-Pay,Home,Yes,Routine visit for tooth sensitivity; no complications noted.
+314,"Chicago, IL",2023-08-02,2023-08-02,42,41-60,Female,Wisdom Tooth Checkup,Dental,1,0,Medicare,Home - Follow-up Advised,No,"Wisdom Tooth Checkup evaluated; patient responded well to care, sent home with advice."
+315,"Chicago, IL",2023-01-29,2023-01-30,67,61+,Female,Minor Acne,Dermatology,1,1,Medicaid,Home - Follow-up Advised,No,Patient presented with minor acne; advised rest and follow-up as needed.
+316,"Dallas, TX",2023-05-08,2023-05-08,6,0-12,Male,Mild Fever,Pediatrics,4,0,Private,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+317,"Chicago, IL",2023-01-16,2023-01-17,23,13-24,Other,General Consultation,Gynecology,3,1,Self-Pay,Home - Follow-up Advised,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+318,"Chicago, IL",2023-05-13,2023-05-13,45,41-60,Male,Mild Sinus Congestion,ENT,3,0,Private,Home - Follow-up Advised,No,Routine visit for mild sinus congestion; no complications noted.
+319,"Columbus, OH",2023-11-30,2023-12-03,6,0-12,Female,Mild Fever,Pediatrics,1,3,Private,Home - Follow-up Advised,No,Routine visit for mild fever; no complications noted.
+320,"Seattle, WA",2023-11-08,2023-11-10,29,25-40,Female,Ear Infection,ENT,3,2,Self-Pay,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+321,"Phoenix, AZ",2023-09-24,2023-09-27,9,0-12,Other,Growth Checkup,Pediatrics,1,3,Private,Home - Follow-up Advised,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+322,"Miami, FL",2023-06-22,2023-06-24,62,61+,Male,Dental Cavity,Dental,3,2,Medicaid,Home - Follow-up Advised,No,"Mild case of dental cavity; standard care provided, patient discharged same day."
+323,"Dallas, TX",2023-11-04,2023-11-07,7,0-12,Male,Mild Fever,Pediatrics,3,3,Medicare,Home,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+324,"Columbus, OH",2023-01-19,2023-01-20,40,25-40,Other,General Consultation,Gynecology,3,1,Medicare,Home - Follow-up Advised,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+325,"Dallas, TX",2023-10-13,2023-10-14,22,13-24,Other,Mild Sinus Congestion,ENT,3,1,Private,Home - Follow-up Advised,No,Routine visit for mild sinus congestion; no complications noted.
+326,"Austin, TX",2023-04-24,2023-04-26,84,61+,Male,Routine Skin Checkup,Dermatology,2,2,Medicaid,Home - Follow-up Advised,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+327,"Louisville, KY",2023-03-02,2023-03-02,38,25-40,Female,Gum Checkup,Dental,4,0,Private,Home,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+328,"Phoenix, AZ",2023-07-31,2023-07-31,68,61+,Female,Minor Acne,Dermatology,2,0,Medicare,Home,No,"Minor Acne evaluated; patient responded well to care, sent home with advice."
+329,"Dallas, TX",2023-09-07,2023-09-09,5,0-12,Male,Vaccination Visit,Pediatrics,2,2,Medicaid,Home,No,Routine visit for vaccination visit; no complications noted.
+330,"Seattle, WA",2023-02-15,2023-02-16,5,0-12,Female,Ear Infection,Pediatrics,4,1,Self-Pay,Home - Follow-up Advised,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+331,"Columbus, OH",2023-07-11,2023-07-11,69,61+,Male,Common Cold,General Medicine,3,0,Medicare,Home,No,Routine visit for common cold; no complications noted.
+332,"Dallas, TX",2023-02-22,2023-02-25,9,0-12,Male,Vaccination Visit,Pediatrics,3,3,Medicare,Home,No,"Mild case of vaccination visit; standard care provided, patient discharged same day."
+333,"Miami, FL",2023-03-10,2023-03-12,43,41-60,Other,Mild Cramps,Gynecology,4,2,Medicaid,Home,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+334,"Columbus, OH",2023-03-09,2023-03-10,29,25-40,Other,Seasonal Flu,General Medicine,1,1,Medicare,Home,No,Patient presented with seasonal flu; advised rest and follow-up as needed.
+335,"Denver, CO",2023-01-25,2023-01-25,50,41-60,Other,Mild Cramps,Gynecology,1,0,Private,Home,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+336,"Columbus, OH",2023-08-31,2023-08-31,51,41-60,Female,Routine Checkup,Gynecology,2,0,Medicare,Home,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+337,"Boston, MA",2023-12-25,2023-12-26,80,61+,Other,Routine Skin Checkup,Dermatology,4,1,Private,Home,No,Patient presented with routine skin checkup; advised rest and follow-up as needed.
+338,"Nashville, TN",2023-05-15,2023-05-15,54,41-60,Male,Prenatal Checkup,Gynecology,2,0,Medicaid,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+339,"Houston, TX",2023-01-02,2023-01-02,10,0-12,Male,Growth Checkup,Pediatrics,1,0,Private,Home - Follow-up Advised,No,Patient presented with growth checkup; advised rest and follow-up as needed.
+340,"Chicago, IL",2023-04-29,2023-05-02,33,25-40,Other,Mild Skin Rash,Dermatology,3,3,Medicaid,Home - Follow-up Advised,No,Routine visit for mild skin rash; no complications noted.
+341,"New York, NY",2023-06-10,2023-06-13,47,41-60,Other,Mild Fever,General Medicine,1,3,Private,Home,No,Routine visit for mild fever; no complications noted.
+342,"Denver, CO",2023-05-18,2023-05-18,57,41-60,Other,Tooth Sensitivity,Dental,3,0,Medicaid,Home,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+343,"Nashville, TN",2023-11-29,2023-11-29,62,61+,Female,Wisdom Tooth Checkup,Dental,2,0,Private,Home,No,Routine visit for wisdom tooth checkup; no complications noted.
+344,"Chicago, IL",2023-10-19,2023-10-22,76,61+,Female,Allergy,General Medicine,2,3,Self-Pay,Home - Follow-up Advised,No,Routine visit for allergy; no complications noted.
+345,"Chicago, IL",2023-08-14,2023-08-14,23,13-24,Female,General Consultation,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,Routine visit for general consultation; no complications noted.
+346,"Columbus, OH",2023-12-19,2023-12-19,67,61+,Other,Routine Skin Checkup,Dermatology,4,0,Medicare,Home - Follow-up Advised,No,"Routine Skin Checkup evaluated; patient responded well to care, sent home with advice."
+347,"Seattle, WA",2023-11-26,2023-11-27,1,0-12,Male,Ear Infection,Pediatrics,4,1,Self-Pay,Home,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+348,"Seattle, WA",2023-09-17,2023-09-18,8,0-12,Male,Vaccination Visit,Pediatrics,4,1,Self-Pay,Home,No,"Vaccination Visit evaluated; patient responded well to care, sent home with advice."
+349,"Portland, OR",2023-03-02,2023-03-05,58,41-60,Female,Allergy,General Medicine,1,3,Private,Home - Follow-up Advised,No,Patient presented with allergy; advised rest and follow-up as needed.
+350,"Nashville, TN",2023-06-05,2023-06-05,80,61+,Other,Routine Checkup,General Medicine,2,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for routine checkup; no complications noted.
+351,"Columbus, OH",2023-11-04,2023-11-07,51,41-60,Other,Mild Cramps,Gynecology,3,3,Self-Pay,Home,No,Routine visit for mild cramps; no complications noted.
+352,"Chicago, IL",2023-05-30,2023-06-01,46,41-60,Other,Mild Fever,General Medicine,1,2,Private,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+353,"Louisville, KY",2023-04-07,2023-04-07,79,61+,Male,Mild Fever,General Medicine,4,0,Medicare,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+354,"Nashville, TN",2023-12-11,2023-12-11,6,0-12,Other,Allergy,General Medicine,4,0,Self-Pay,Home,Yes,Patient presented with allergy; advised rest and follow-up as needed.
+355,"Phoenix, AZ",2023-09-18,2023-09-19,75,61+,Female,Hearing Checkup,ENT,2,1,Medicare,Home,No,"Mild case of hearing checkup; standard care provided, patient discharged same day."
+356,"Seattle, WA",2023-12-21,2023-12-22,54,41-60,Other,Hearing Checkup,ENT,3,1,Self-Pay,Home - Follow-up Advised,Yes,Routine visit for hearing checkup; no complications noted.
+357,"Dallas, TX",2023-10-08,2023-10-10,9,0-12,Other,Growth Checkup,Pediatrics,2,2,Medicare,Home,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+358,"Columbus, OH",2023-09-15,2023-09-17,84,61+,Male,Allergy,Dermatology,1,2,Medicaid,Home - Follow-up Advised,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+359,"Nashville, TN",2023-09-25,2023-09-25,55,41-60,Male,Routine Skin Checkup,Dermatology,1,0,Self-Pay,Home,No,Routine visit for routine skin checkup; no complications noted.
+360,"Portland, OR",2023-05-09,2023-05-09,37,25-40,Other,Routine Cleaning,Dental,2,0,Private,Home - Follow-up Advised,No,Patient presented with routine cleaning; advised rest and follow-up as needed.
+361,"Boston, MA",2023-12-12,2023-12-12,14,13-24,Other,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+362,"Chicago, IL",2023-08-02,2023-08-04,49,41-60,Female,Mild Skin Rash,Dermatology,1,2,Private,Home - Follow-up Advised,No,"Mild Skin Rash evaluated; patient responded well to care, sent home with advice."
+363,"New York, NY",2023-04-10,2023-04-12,6,0-12,Other,Vaccination Visit,Pediatrics,4,2,Medicare,Home,No,Patient presented with vaccination visit; advised rest and follow-up as needed.
+364,"Dallas, TX",2023-10-12,2023-10-12,43,41-60,Female,Routine Checkup,Gynecology,3,0,Medicare,Home,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+365,"Phoenix, AZ",2023-03-20,2023-03-20,20,13-24,Male,Wisdom Tooth Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+366,"Denver, CO",2023-04-23,2023-04-24,41,41-60,Other,Minor Headache,General Medicine,1,1,Medicare,Home - Follow-up Advised,No,Patient presented with minor headache; advised rest and follow-up as needed.
+367,"Boston, MA",2023-06-19,2023-06-19,28,25-40,Other,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+368,"Austin, TX",2023-06-27,2023-06-30,15,13-24,Other,Ear Infection,ENT,2,3,Medicare,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+369,"Miami, FL",2023-05-25,2023-05-25,33,25-40,Other,Allergy,General Medicine,3,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for allergy; no complications noted.
+370,"Boston, MA",2023-03-27,2023-03-27,11,0-12,Male,Gum Checkup,Dental,1,0,Private,Home,No,Routine visit for gum checkup; no complications noted.
+371,"Austin, TX",2023-10-03,2023-10-06,14,13-24,Male,Minor Acne,Dermatology,1,3,Medicare,Home,No,Patient presented with minor acne; advised rest and follow-up as needed.
+372,"Columbus, OH",2023-05-09,2023-05-09,7,0-12,Male,Common Cold,General Medicine,2,0,Medicaid,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+373,"Houston, TX",2023-12-11,2023-12-11,17,13-24,Female,Mild Cramps,Gynecology,1,0,Private,Home,No,"Mild case of mild cramps; standard care provided, patient discharged same day."
+374,"Columbus, OH",2023-06-04,2023-06-04,38,25-40,Other,Ear Infection,ENT,3,0,Self-Pay,Home - Follow-up Advised,No,Patient presented with ear infection; advised rest and follow-up as needed.
+375,"Miami, FL",2023-03-11,2023-03-11,50,41-60,Male,Prenatal Checkup,Gynecology,4,0,Medicaid,Home,No,"Mild case of prenatal checkup; standard care provided, patient discharged same day."
+376,"Houston, TX",2023-03-05,2023-03-05,72,61+,Male,Routine Checkup,General Medicine,1,0,Private,Home - Follow-up Advised,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+377,"Dallas, TX",2023-11-27,2023-11-28,6,0-12,Female,Vaccination Visit,Pediatrics,2,1,Medicare,Home,No,Routine visit for vaccination visit; no complications noted.
+378,"Louisville, KY",2023-10-09,2023-10-12,73,61+,Male,Seasonal Flu,General Medicine,1,3,Medicaid,Home,No,"Seasonal Flu evaluated; patient responded well to care, sent home with advice."
+379,"Austin, TX",2023-12-02,2023-12-03,17,13-24,Other,Tooth Sensitivity,Dental,1,1,Medicaid,Home,No,"Tooth Sensitivity evaluated; patient responded well to care, sent home with advice."
+380,"Austin, TX",2023-06-06,2023-06-07,55,41-60,Other,Mild Cramps,Gynecology,3,1,Medicaid,Home - Follow-up Advised,No,Routine visit for mild cramps; no complications noted.
+381,"Dallas, TX",2023-03-10,2023-03-12,8,0-12,Female,Growth Checkup,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+382,"Miami, FL",2023-11-07,2023-11-07,23,13-24,Other,Ear Infection,ENT,3,0,Medicare,Home,No,Patient presented with ear infection; advised rest and follow-up as needed.
+383,"Portland, OR",2023-11-20,2023-11-20,3,0-12,Other,Mild Skin Rash,Dermatology,4,0,Medicare,Home,No,"Mild Skin Rash evaluated; patient responded well to care, sent home with advice."
+384,"Portland, OR",2023-04-25,2023-04-27,47,41-60,Female,Allergy,Dermatology,2,2,Self-Pay,Home,No,Patient presented with allergy; advised rest and follow-up as needed.
+385,"Phoenix, AZ",2023-03-26,2023-03-27,79,61+,Other,Allergy,Dermatology,4,1,Medicare,Home,No,Routine visit for allergy; no complications noted.
+386,"Nashville, TN",2023-04-23,2023-04-26,46,41-60,Male,Minor Acne,Dermatology,2,3,Private,Home - Follow-up Advised,No,Routine visit for minor acne; no complications noted.
+387,"Portland, OR",2023-08-21,2023-08-21,50,41-60,Female,Mild Sinus Congestion,ENT,1,0,Medicaid,Home,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+388,"Miami, FL",2023-10-19,2023-10-20,75,61+,Other,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home - Follow-up Advised,No,Patient presented with routine skin checkup; advised rest and follow-up as needed.
+389,"Miami, FL",2023-09-22,2023-09-25,49,41-60,Male,Mild Sinus Congestion,ENT,3,3,Medicaid,Home - Follow-up Advised,No,Patient presented with mild sinus congestion; advised rest and follow-up as needed.
+390,"Austin, TX",2023-04-28,2023-04-28,57,41-60,Male,Sore Throat,ENT,3,0,Medicare,Home,No,Patient presented with sore throat; advised rest and follow-up as needed.
+391,"Columbus, OH",2023-02-28,2023-03-03,54,41-60,Female,Allergy,Dermatology,4,3,Self-Pay,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+392,"Dallas, TX",2023-10-21,2023-10-22,6,0-12,Male,Seasonal Flu,General Medicine,2,1,Private,Home,No,Routine visit for seasonal flu; no complications noted.
+393,"Seattle, WA",2023-11-23,2023-11-23,77,61+,Other,Hearing Checkup,ENT,3,0,Private,Home,No,"Hearing Checkup evaluated; patient responded well to care, sent home with advice."
+394,"Phoenix, AZ",2023-03-15,2023-03-16,13,13-24,Other,Mild Fever,Pediatrics,3,1,Medicare,Home - Follow-up Advised,No,Patient presented with mild fever; advised rest and follow-up as needed.
+395,"New York, NY",2023-02-25,2023-02-25,12,0-12,Male,Growth Checkup,Pediatrics,2,0,Self-Pay,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+396,"Boston, MA",2023-03-02,2023-03-02,69,61+,Other,Ear Infection,ENT,4,0,Medicare,Home,No,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+397,"Boston, MA",2023-12-24,2023-12-27,48,41-60,Male,Hearing Checkup,ENT,2,3,Self-Pay,Home - Follow-up Advised,No,Patient presented with hearing checkup; advised rest and follow-up as needed.
+398,"Nashville, TN",2023-04-30,2023-04-30,32,25-40,Female,Prenatal Checkup,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,Patient presented with prenatal checkup; advised rest and follow-up as needed.
+399,"Denver, CO",2023-07-12,2023-07-13,67,61+,Male,Ear Infection,ENT,3,1,Self-Pay,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+400,"Boston, MA",2023-07-07,2023-07-07,55,41-60,Other,Gum Checkup,Dental,3,0,Self-Pay,Home,No,"Gum Checkup evaluated; patient responded well to care, sent home with advice."
+401,"Seattle, WA",2023-06-07,2023-06-09,15,13-24,Female,Vaccination Visit,Pediatrics,4,2,Medicare,Home,No,Routine visit for vaccination visit; no complications noted.
+402,"Chicago, IL",2023-06-23,2023-06-23,66,61+,Female,Seasonal Flu,General Medicine,2,0,Self-Pay,Home,No,Routine visit for seasonal flu; no complications noted.
+403,"Miami, FL",2023-05-15,2023-05-16,21,13-24,Male,General Consultation,Gynecology,3,1,Private,Home,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+404,"Miami, FL",2023-03-31,2023-04-03,77,61+,Male,Mild Sinus Congestion,ENT,4,3,Private,Home,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+405,"Houston, TX",2023-03-28,2023-03-28,7,0-12,Other,Common Cold,Pediatrics,3,0,Medicare,Home,Yes,"Mild case of common cold; standard care provided, patient discharged same day."
+406,"Atlanta, GA",2023-10-28,2023-10-29,41,41-60,Female,Mild Cramps,Gynecology,1,1,Private,Home,No,"Mild case of mild cramps; standard care provided, patient discharged same day."
+407,"Portland, OR",2023-04-10,2023-04-13,29,25-40,Other,Tooth Sensitivity,Dental,4,3,Private,Home - Follow-up Advised,No,Patient presented with tooth sensitivity; advised rest and follow-up as needed.
+408,"Phoenix, AZ",2023-06-24,2023-06-24,65,61+,Female,Ear Infection,ENT,3,0,Medicaid,Home - Follow-up Advised,Yes,"Ear Infection evaluated; patient responded well to care, sent home with advice."
+409,"Columbus, OH",2023-08-24,2023-08-24,14,13-24,Other,Vaccination Visit,Pediatrics,4,0,Private,Home - Follow-up Advised,No,Routine visit for vaccination visit; no complications noted.
+410,"Columbus, OH",2023-06-30,2023-06-30,41,41-60,Female,Allergy,Dermatology,3,0,Medicare,Home - Follow-up Advised,No,"Mild case of allergy; standard care provided, patient discharged same day."
+411,"Atlanta, GA",2023-06-10,2023-06-10,23,13-24,Female,Routine Checkup,General Medicine,3,0,Medicare,Home - Follow-up Advised,No,Routine visit for routine checkup; no complications noted.
+412,"Louisville, KY",2023-05-04,2023-05-04,31,25-40,Other,Prenatal Checkup,Gynecology,3,0,Medicare,Home,No,"Mild case of prenatal checkup; standard care provided, patient discharged same day."
+413,"Austin, TX",2023-12-13,2023-12-16,3,0-12,Male,Common Cold,Pediatrics,1,3,Private,Home - Follow-up Advised,No,"Common Cold evaluated; patient responded well to care, sent home with advice."
+414,"Boston, MA",2023-09-19,2023-09-21,63,61+,Male,Mild Sinus Congestion,ENT,4,2,Medicare,Home,No,"Mild Sinus Congestion evaluated; patient responded well to care, sent home with advice."
+415,"Seattle, WA",2023-07-21,2023-07-21,48,41-60,Female,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+416,"Dallas, TX",2023-04-18,2023-04-21,2,0-12,Other,Mild Skin Rash,Dermatology,1,3,Medicaid,Home - Follow-up Advised,No,Routine visit for mild skin rash; no complications noted.
+417,"Denver, CO",2023-08-30,2023-09-01,31,25-40,Female,Mild Sinus Congestion,ENT,3,2,Medicare,Home - Follow-up Advised,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+418,"Boston, MA",2023-04-03,2023-04-03,36,25-40,Female,Wisdom Tooth Checkup,Dental,2,0,Medicare,Home,No,Routine visit for wisdom tooth checkup; no complications noted.
+419,"New York, NY",2023-03-16,2023-03-17,49,41-60,Male,Hearing Checkup,ENT,4,1,Private,Home,No,"Mild case of hearing checkup; standard care provided, patient discharged same day."
+420,"Chicago, IL",2023-10-18,2023-10-18,32,25-40,Other,Mild Cramps,Gynecology,4,0,Private,Home,No,"Mild case of mild cramps; standard care provided, patient discharged same day."
+421,"Miami, FL",2023-06-21,2023-06-21,44,41-60,Other,Routine Checkup,Gynecology,3,0,Medicaid,Home - Follow-up Advised,No,"Mild case of routine checkup; standard care provided, patient discharged same day."
+422,"Portland, OR",2023-06-29,2023-06-30,53,41-60,Male,Dental Cavity,Dental,2,1,Medicaid,Home - Follow-up Advised,No,"Dental Cavity evaluated; patient responded well to care, sent home with advice."
+423,"Miami, FL",2023-11-11,2023-11-13,11,0-12,Female,Minor Acne,Dermatology,4,2,Medicare,Home,No,"Mild case of minor acne; standard care provided, patient discharged same day."
+424,"Atlanta, GA",2023-03-24,2023-03-26,20,13-24,Male,General Consultation,Gynecology,2,2,Medicaid,Home - Follow-up Advised,No,"Mild case of general consultation; standard care provided, patient discharged same day."
+425,"New York, NY",2023-07-05,2023-07-08,35,25-40,Female,Hearing Checkup,ENT,4,3,Medicare,Home,No,Routine visit for hearing checkup; no complications noted.
+426,"Seattle, WA",2023-03-27,2023-03-30,11,0-12,Male,Routine Skin Checkup,Dermatology,1,3,Private,Home,No,Patient presented with routine skin checkup; advised rest and follow-up as needed.
+427,"Louisville, KY",2023-02-23,2023-02-25,68,61+,Male,Allergy,General Medicine,2,2,Private,Home - Follow-up Advised,No,"Mild case of allergy; standard care provided, patient discharged same day."
+428,"Austin, TX",2023-03-29,2023-03-29,24,13-24,Other,Prenatal Checkup,Gynecology,1,0,Private,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+429,"Seattle, WA",2023-03-11,2023-03-12,51,41-60,Female,Mild Cramps,Gynecology,4,1,Self-Pay,Home - Follow-up Advised,No,Routine visit for mild cramps; no complications noted.
+430,"Chicago, IL",2023-07-31,2023-08-02,40,25-40,Female,Allergy,General Medicine,2,2,Medicaid,Home,No,Routine visit for allergy; no complications noted.
+431,"Boston, MA",2023-01-05,2023-01-08,61,61+,Other,Tooth Sensitivity,Dental,4,3,Medicaid,Home,No,"Mild case of tooth sensitivity; standard care provided, patient discharged same day."
+432,"Atlanta, GA",2023-07-11,2023-07-12,1,0-12,Other,Sore Throat,ENT,4,1,Self-Pay,Home - Follow-up Advised,No,"Sore Throat evaluated; patient responded well to care, sent home with advice."
+433,"Portland, OR",2023-08-05,2023-08-05,32,25-40,Male,Prenatal Checkup,Gynecology,2,0,Medicaid,Home - Follow-up Advised,No,"Mild case of prenatal checkup; standard care provided, patient discharged same day."
+434,"Dallas, TX",2023-03-11,2023-03-11,20,13-24,Male,Prenatal Checkup,Gynecology,3,0,Private,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+435,"Atlanta, GA",2023-01-26,2023-01-26,0,0-12,Male,Vaccination Visit,Pediatrics,2,0,Private,Home - Follow-up Advised,No,"Vaccination Visit evaluated; patient responded well to care, sent home with advice."
+436,"Boston, MA",2023-03-19,2023-03-19,30,25-40,Male,Mild Skin Rash,Dermatology,4,0,Medicare,Home - Follow-up Advised,No,"Mild Skin Rash evaluated; patient responded well to care, sent home with advice."
+437,"Houston, TX",2023-02-11,2023-02-11,5,0-12,Female,Wisdom Tooth Checkup,Dental,2,0,Private,Home - Follow-up Advised,No,"Wisdom Tooth Checkup evaluated; patient responded well to care, sent home with advice."
+438,"Nashville, TN",2023-01-07,2023-01-07,8,0-12,Female,Mild Fever,Pediatrics,2,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for mild fever; no complications noted.
+439,"New York, NY",2023-04-17,2023-04-17,49,41-60,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home - Follow-up Advised,No,Patient presented with routine checkup; advised rest and follow-up as needed.
+440,"Louisville, KY",2023-11-23,2023-11-25,33,25-40,Female,Mild Skin Rash,Dermatology,2,2,Medicaid,Home,No,Patient presented with mild skin rash; advised rest and follow-up as needed.
+441,"Nashville, TN",2023-03-27,2023-03-29,10,0-12,Male,Growth Checkup,Pediatrics,1,2,Self-Pay,Home,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+442,"Boston, MA",2023-05-08,2023-05-09,48,41-60,Male,Allergy,Dermatology,4,1,Private,Home - Follow-up Advised,No,Patient presented with allergy; advised rest and follow-up as needed.
+443,"Portland, OR",2023-12-26,2023-12-26,83,61+,Male,Mild Fever,General Medicine,2,0,Self-Pay,Home,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+444,"Seattle, WA",2023-07-13,2023-07-13,17,13-24,Other,Prenatal Checkup,Gynecology,3,0,Medicare,Home - Follow-up Advised,No,"Prenatal Checkup evaluated; patient responded well to care, sent home with advice."
+445,"Dallas, TX",2023-09-08,2023-09-09,70,61+,Other,Mild Sinus Congestion,ENT,2,1,Medicaid,Home - Follow-up Advised,No,Routine visit for mild sinus congestion; no complications noted.
+446,"Columbus, OH",2023-06-01,2023-06-01,20,13-24,Female,Routine Checkup,General Medicine,3,0,Medicaid,Home - Follow-up Advised,No,"Routine Checkup evaluated; patient responded well to care, sent home with advice."
+447,"Columbus, OH",2023-07-06,2023-07-07,3,0-12,Other,Allergy,Dermatology,3,1,Private,Home - Follow-up Advised,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+448,"Houston, TX",2023-06-15,2023-06-18,79,61+,Female,Sore Throat,ENT,3,3,Private,Home,No,Patient presented with sore throat; advised rest and follow-up as needed.
+449,"Chicago, IL",2023-02-24,2023-02-27,1,0-12,Male,Mild Fever,Pediatrics,2,3,Private,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+450,"Houston, TX",2023-12-26,2023-12-28,68,61+,Other,Minor Acne,Dermatology,1,2,Medicaid,Home,No,Patient presented with minor acne; advised rest and follow-up as needed.
+451,"Nashville, TN",2023-11-24,2023-11-24,2,0-12,Female,Growth Checkup,Pediatrics,3,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of growth checkup; standard care provided, patient discharged same day."
+452,"Louisville, KY",2023-02-09,2023-02-10,10,0-12,Female,Ear Infection,ENT,1,1,Private,Home,No,Routine visit for ear infection; no complications noted.
+453,"Denver, CO",2023-04-02,2023-04-05,73,61+,Other,Sore Throat,ENT,1,3,Medicaid,Home - Follow-up Advised,No,Patient presented with sore throat; advised rest and follow-up as needed.
+454,"Austin, TX",2023-06-22,2023-06-23,12,0-12,Other,Mild Fever,Pediatrics,4,1,Medicaid,Home - Follow-up Advised,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+455,"Seattle, WA",2023-05-04,2023-05-05,36,25-40,Other,General Consultation,Gynecology,4,1,Medicaid,Home - Follow-up Advised,Yes,"General Consultation evaluated; patient responded well to care, sent home with advice."
+456,"Louisville, KY",2023-11-02,2023-11-02,5,0-12,Female,Minor Headache,General Medicine,2,0,Medicaid,Home,No,Routine visit for minor headache; no complications noted.
+457,"New York, NY",2023-09-19,2023-09-20,36,25-40,Other,Dental Cavity,Dental,1,1,Private,Home - Follow-up Advised,No,"Mild case of dental cavity; standard care provided, patient discharged same day."
+458,"Louisville, KY",2023-05-12,2023-05-12,32,25-40,Male,Gum Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+459,"Nashville, TN",2023-09-07,2023-09-07,62,61+,Male,Routine Skin Checkup,Dermatology,3,0,Private,Home - Follow-up Advised,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+460,"Nashville, TN",2023-04-27,2023-04-27,54,41-60,Male,Wisdom Tooth Checkup,Dental,1,0,Self-Pay,Home,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+461,"Boston, MA",2023-12-24,2023-12-25,42,41-60,Other,Sore Throat,ENT,2,1,Private,Home - Follow-up Advised,Yes,Patient presented with sore throat; advised rest and follow-up as needed.
+462,"Nashville, TN",2023-03-17,2023-03-18,9,0-12,Female,Growth Checkup,Pediatrics,3,1,Private,Home - Follow-up Advised,No,"Growth Checkup evaluated; patient responded well to care, sent home with advice."
+463,"Columbus, OH",2023-08-11,2023-08-12,52,41-60,Other,Dental Cavity,Dental,2,1,Self-Pay,Home,No,Routine visit for dental cavity; no complications noted.
+464,"Denver, CO",2023-05-17,2023-05-20,32,25-40,Male,Sore Throat,ENT,3,3,Private,Home,No,"Mild case of sore throat; standard care provided, patient discharged same day."
+465,"Phoenix, AZ",2023-11-01,2023-11-01,42,41-60,Female,Routine Cleaning,Dental,1,0,Medicaid,Home,Yes,"Routine Cleaning evaluated; patient responded well to care, sent home with advice."
+466,"Nashville, TN",2023-04-30,2023-05-01,57,41-60,Male,Sore Throat,ENT,3,1,Medicare,Home,No,Routine visit for sore throat; no complications noted.
+467,"Louisville, KY",2023-06-25,2023-06-25,37,25-40,Male,Sore Throat,ENT,3,0,Self-Pay,Home - Follow-up Advised,No,Routine visit for sore throat; no complications noted.
+468,"Nashville, TN",2023-09-05,2023-09-06,8,0-12,Other,Ear Infection,Pediatrics,1,1,Self-Pay,Home,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+469,"Miami, FL",2023-08-27,2023-08-27,8,0-12,Male,Ear Infection,Pediatrics,1,0,Self-Pay,Home - Follow-up Advised,No,"Mild case of ear infection; standard care provided, patient discharged same day."
+470,"Phoenix, AZ",2023-07-17,2023-07-18,38,25-40,Other,Common Cold,General Medicine,4,1,Private,Home - Follow-up Advised,No,Patient presented with common cold; advised rest and follow-up as needed.
+471,"Atlanta, GA",2023-01-12,2023-01-12,14,13-24,Other,Mild Fever,Pediatrics,2,0,Medicaid,Home - Follow-up Advised,No,Routine visit for mild fever; no complications noted.
+472,"Miami, FL",2023-11-17,2023-11-19,46,41-60,Female,Mild Fever,General Medicine,2,2,Medicaid,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+473,"Denver, CO",2023-03-19,2023-03-19,36,25-40,Male,Routine Checkup,General Medicine,3,0,Self-Pay,Home,No,Routine visit for routine checkup; no complications noted.
+474,"Louisville, KY",2023-08-07,2023-08-07,52,41-60,Male,Prenatal Checkup,Gynecology,3,0,Medicaid,Home - Follow-up Advised,No,Routine visit for prenatal checkup; no complications noted.
+475,"Portland, OR",2023-12-19,2023-12-20,18,13-24,Female,Sore Throat,ENT,4,1,Medicare,Home,No,Patient presented with sore throat; advised rest and follow-up as needed.
+476,"Miami, FL",2023-01-16,2023-01-18,4,0-12,Other,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,"Mild case of vaccination visit; standard care provided, patient discharged same day."
+477,"Nashville, TN",2023-04-05,2023-04-05,3,0-12,Male,Mild Fever,Pediatrics,3,0,Medicare,Home,No,"Mild case of mild fever; standard care provided, patient discharged same day."
+478,"New York, NY",2023-09-15,2023-09-18,62,61+,Male,Minor Headache,General Medicine,3,3,Medicare,Home - Follow-up Advised,No,Routine visit for minor headache; no complications noted.
+479,"Houston, TX",2023-01-08,2023-01-10,1,0-12,Female,Mild Fever,Pediatrics,4,2,Medicare,Home,No,Routine visit for mild fever; no complications noted.
+480,"Denver, CO",2023-05-07,2023-05-10,36,25-40,Female,General Consultation,Gynecology,4,3,Private,Home - Follow-up Advised,No,Patient presented with general consultation; advised rest and follow-up as needed.
+481,"Columbus, OH",2023-01-22,2023-01-23,58,41-60,Female,Ear Infection,ENT,4,1,Private,Home - Follow-up Advised,No,Patient presented with ear infection; advised rest and follow-up as needed.
+482,"Miami, FL",2023-06-05,2023-06-07,14,13-24,Female,Vaccination Visit,Pediatrics,4,2,Medicare,Home - Follow-up Advised,No,Patient presented with vaccination visit; advised rest and follow-up as needed.
+483,"Austin, TX",2023-08-20,2023-08-20,60,41-60,Other,Allergy,Dermatology,1,0,Medicare,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+484,"Miami, FL",2023-04-14,2023-04-17,59,41-60,Other,Seasonal Flu,General Medicine,1,3,Medicaid,Home - Follow-up Advised,No,Routine visit for seasonal flu; no complications noted.
+485,"Portland, OR",2023-12-28,2023-12-31,12,0-12,Male,Mild Skin Rash,Dermatology,3,3,Private,Home - Follow-up Advised,No,Routine visit for mild skin rash; no complications noted.
+486,"Nashville, TN",2023-06-21,2023-06-22,18,13-24,Male,General Consultation,Gynecology,2,1,Medicare,Home,No,"General Consultation evaluated; patient responded well to care, sent home with advice."
+487,"Boston, MA",2023-11-17,2023-11-18,58,41-60,Female,Tooth Sensitivity,Dental,1,1,Medicare,Home,No,"Mild case of tooth sensitivity; standard care provided, patient discharged same day."
+488,"Seattle, WA",2023-10-06,2023-10-06,64,61+,Female,Allergy,General Medicine,4,0,Medicare,Home,No,"Allergy evaluated; patient responded well to care, sent home with advice."
+489,"New York, NY",2023-11-04,2023-11-04,21,13-24,Other,General Consultation,Gynecology,2,0,Medicaid,Home,No,Patient presented with general consultation; advised rest and follow-up as needed.
+490,"New York, NY",2023-01-17,2023-01-19,5,0-12,Male,Routine Skin Checkup,Dermatology,3,2,Private,Home,No,Routine visit for routine skin checkup; no complications noted.
+491,"Dallas, TX",2023-12-21,2023-12-22,79,61+,Other,Routine Skin Checkup,Dermatology,4,1,Medicaid,Home,No,"Mild case of routine skin checkup; standard care provided, patient discharged same day."
+492,"Atlanta, GA",2023-10-09,2023-10-09,9,0-12,Female,Wisdom Tooth Checkup,Dental,1,0,Medicaid,Home - Follow-up Advised,No,"Mild case of wisdom tooth checkup; standard care provided, patient discharged same day."
+493,"Columbus, OH",2023-04-18,2023-04-18,53,41-60,Other,Gum Checkup,Dental,2,0,Private,Home,No,Patient presented with gum checkup; advised rest and follow-up as needed.
+494,"Columbus, OH",2023-06-12,2023-06-14,43,41-60,Other,Mild Cramps,Gynecology,3,2,Medicare,Home - Follow-up Advised,No,"Mild Cramps evaluated; patient responded well to care, sent home with advice."
+495,"Columbus, OH",2023-05-29,2023-05-29,55,41-60,Male,Prenatal Checkup,Gynecology,2,0,Private,Home,No,Patient presented with prenatal checkup; advised rest and follow-up as needed.
+496,"Louisville, KY",2023-07-31,2023-07-31,79,61+,Female,Allergy,Dermatology,3,0,Medicaid,Home,No,"Mild case of allergy; standard care provided, patient discharged same day."
+497,"Atlanta, GA",2023-09-17,2023-09-19,40,25-40,Female,Dental Cavity,Dental,1,2,Private,Home - Follow-up Advised,No,Patient presented with dental cavity; advised rest and follow-up as needed.
+498,"Columbus, OH",2023-12-11,2023-12-14,10,0-12,Female,Mild Fever,Pediatrics,4,3,Private,Home,No,"Mild Fever evaluated; patient responded well to care, sent home with advice."
+499,"Austin, TX",2023-01-29,2023-01-31,60,41-60,Female,Mild Sinus Congestion,ENT,3,2,Private,Home,No,"Mild case of mild sinus congestion; standard care provided, patient discharged same day."
+500,"Chicago, IL",2023-06-23,2023-06-26,36,25-40,Male,Seasonal Flu,General Medicine,2,3,Self-Pay,Home,No,"Mild case of seasonal flu; standard care provided, patient discharged same day."

@@ -1,0 +1,501 @@
+Age_Group,Gender,Condition_Type,Department,Severity_Score,Length_of_Stay,Insurance_Type,Discharge_Status,Readmission_Within_30_Days,Anonymized_ID,Region,Admission_Month_Year,Discharge_Month_Year,Clinical_Notes_Scrubbed
+0-12,Other,Mild Skin Rash,Dermatology,2,1,Medicare,Home,No,6b86b273ff,South,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Hearing Checkup,ENT,2,1,Private,Home,No,d4735e3a26,South,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Growth Checkup,Pediatrics,3,3,Medicaid,Home,No,4e07408562,Northeast,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Common Cold,General Medicine,3,2,Private,Home - Follow-up Advised,No,4b227777d4,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Routine Checkup,General Medicine,3,0,Medicare,Home,No,ef2d127de3,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Female,Seasonal Flu,General Medicine,3,3,Medicare,Home - Follow-up Advised,No,e7f6c01177,Midwest,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Mild Skin Rash,Dermatology,2,1,Self-Pay,Home - Follow-up Advised,No,7902699be4,South,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Routine Skin Checkup,Dermatology,4,2,Medicaid,Home,No,2c624232cd,West,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Growth Checkup,Pediatrics,3,1,Medicare,Home,No,19581e27de,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Minor Acne,Dermatology,2,1,Self-Pay,Home,No,4a44dc1536,Midwest,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,Yes,4fc82b26ae,Midwest,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Mild Skin Rash,Dermatology,1,2,Medicaid,Home - Follow-up Advised,No,6b51d431df,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Sore Throat,ENT,2,2,Medicare,Home - Follow-up Advised,No,3fdba35f04,West,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Mild Sinus Congestion,ENT,3,2,Medicare,Home,No,8527a891e2,West,2023-02,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Minor Headache,General Medicine,2,1,Self-Pay,Home,No,e629fa6598,Midwest,2023-09,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Ear Infection,Pediatrics,3,3,Self-Pay,Home - Follow-up Advised,No,b17ef6d19c,South,2023-06,2023-06,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Dental Cavity,Dental,1,1,Private,Home,No,4523540f15,South,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Dental Cavity,Dental,2,3,Medicare,Home - Follow-up Advised,No,4ec9599fc2,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Common Cold,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,9400f1b21c,South,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Allergy,General Medicine,2,1,Self-Pay,Home,No,f5ca38f748,South,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Common Cold,Pediatrics,1,0,Private,Home,No,6f4b661212,West,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Growth Checkup,Pediatrics,4,0,Medicaid,Home - Follow-up Advised,No,785f3ec7eb,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Mild Fever,Pediatrics,3,0,Private,Home,No,535fa30d7e,West,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Routine Checkup,General Medicine,1,0,Medicare,Home - Follow-up Advised,No,c2356069e9,South,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Ear Infection,ENT,3,2,Medicare,Home - Follow-up Advised,No,b7a56873cd,West,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Routine Skin Checkup,Dermatology,4,0,Private,Home,No,5f9c4ab08c,West,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Vaccination Visit,Pediatrics,2,2,Self-Pay,Home - Follow-up Advised,No,670671cd97,Northeast,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Routine Skin Checkup,Dermatology,1,2,Private,Home,No,59e19706d5,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Routine Skin Checkup,Dermatology,4,2,Medicaid,Home,No,35135aaa6c,West,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Common Cold,General Medicine,2,2,Self-Pay,Home - Follow-up Advised,No,624b60c58c,South,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Allergy,Dermatology,4,1,Medicare,Home,No,eb1e33e8a8,South,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Routine Cleaning,Dental,3,0,Self-Pay,Home,No,e29c9c180c,South,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Growth Checkup,Pediatrics,2,3,Medicaid,Home,No,c6f3ac5794,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Allergy,General Medicine,3,2,Medicare,Home,No,86e5014965,South,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Tooth Sensitivity,Dental,3,3,Private,Home,No,9f14025af0,South,2023-06,2023-07,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Mild Sinus Congestion,ENT,3,3,Medicaid,Home - Follow-up Advised,No,76a50887d8,West,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Prenatal Checkup,Gynecology,1,0,Medicare,Home - Follow-up Advised,No,7a61b53701,Midwest,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Mild Sinus Congestion,ENT,4,2,Medicaid,Home - Follow-up Advised,No,aea92132c4,West,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+0-12,Other,Growth Checkup,Pediatrics,4,2,Private,Home - Follow-up Advised,No,0b918943df,West,2023-03,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,General Consultation,Gynecology,2,3,Private,Home - Follow-up Advised,No,d59eced1de,Midwest,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Male,Seasonal Flu,General Medicine,1,1,Private,Home,Yes,3d914f9348,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,General Consultation,Gynecology,4,3,Self-Pay,Home,No,73475cb40a,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Allergy,General Medicine,1,3,Medicare,Home,No,44cb730c42,Northeast,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Routine Skin Checkup,Dermatology,4,3,Medicare,Home - Follow-up Advised,No,71ee45a3c0,Northeast,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Routine Skin Checkup,Dermatology,3,1,Self-Pay,Home,No,811786ad1a,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Tooth Sensitivity,Dental,2,1,Self-Pay,Home,No,25fc0e7096,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Mild Cramps,Gynecology,2,0,Self-Pay,Home - Follow-up Advised,No,31489056e0,West,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Hearing Checkup,ENT,4,2,Self-Pay,Home,No,98010bd927,South,2023-06,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Female,Routine Checkup,Gynecology,4,0,Medicare,Home - Follow-up Advised,No,0e17daca5f,West,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,1a6562590e,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Growth Checkup,Pediatrics,4,2,Medicaid,Home,No,031b4af519,South,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Routine Cleaning,Dental,1,0,Private,Home,No,41cfc0d1f2,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+13-24,Other,Mild Fever,Pediatrics,4,1,Medicaid,Home - Follow-up Advised,No,2858dcd105,West,2023-02,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home,No,2fca346db6,South,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Minor Headache,General Medicine,1,0,Medicaid,Home - Follow-up Advised,No,02d20bbd7e,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Allergy,General Medicine,4,2,Medicare,Home - Follow-up Advised,No,7688b6ef52,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Hearing Checkup,ENT,3,2,Medicare,Home,No,c837649cce,West,2023-10,2023-11,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,General Consultation,Gynecology,2,2,Self-Pay,Home,No,6208ef0f77,South,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Gum Checkup,Dental,2,0,Private,Home,No,3e1e967e9b,West,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Minor Acne,Dermatology,1,3,Private,Home - Follow-up Advised,No,39fa9ec190,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Gum Checkup,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,d029fa3a95,West,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Male,Tooth Sensitivity,Dental,1,2,Medicare,Home,No,81b8a03f97,West,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Male,Routine Skin Checkup,Dermatology,3,1,Medicare,Home - Follow-up Advised,No,da4ea2a550,West,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+0-12,Other,Dental Cavity,Dental,4,1,Private,Home,No,a68b412c42,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Mild Cramps,Gynecology,1,3,Private,Home - Follow-up Advised,No,108c995b95,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Mild Fever,Pediatrics,4,0,Medicare,Home - Follow-up Advised,No,3ada92f28b,West,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Hearing Checkup,ENT,1,0,Medicare,Home,No,49d180ecf5,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,No,a21855da08,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Minor Acne,Dermatology,2,2,Self-Pay,Home,No,c75cb66ae2,Midwest,2023-04,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,ff5a1ae012,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Minor Acne,Dermatology,4,3,Private,Home,No,7f2253d7e2,South,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Mild Sinus Congestion,ENT,3,0,Private,Home,No,8722616204,Midwest,2023-04,2023-04,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Routine Cleaning,Dental,4,0,Private,Home - Follow-up Advised,No,96061e92f5,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Female,Mild Skin Rash,Dermatology,3,3,Self-Pay,Home,No,eb624dbe56,South,2023-07,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Dental Cavity,Dental,4,3,Private,Home,No,f369cb89fc,West,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Minor Acne,Dermatology,3,1,Self-Pay,Home - Follow-up Advised,No,f74efabef1,Midwest,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Allergy,Dermatology,1,3,Medicare,Home,No,a88a7902cb,South,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Cramps,Gynecology,4,3,Self-Pay,Home,No,349c41201b,Northeast,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Ear Infection,Pediatrics,3,3,Medicaid,Home,No,98a3ab7c34,South,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Growth Checkup,Pediatrics,4,3,Medicaid,Home,Yes,48449a14a4,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Growth Checkup,Pediatrics,4,3,Medicare,Home - Follow-up Advised,Yes,5316ca1c5d,Northeast,2023-08,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Allergy,General Medicine,2,0,Self-Pay,Home,No,a46e37632f,Northeast,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Gum Checkup,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,bbb965ab0c,South,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Ear Infection,ENT,2,2,Private,Home - Follow-up Advised,Yes,44c8031cb0,Northeast,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Prenatal Checkup,Gynecology,3,0,Private,Home - Follow-up Advised,No,b4944c6ff0,West,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+13-24,Other,Ear Infection,Pediatrics,2,1,Medicare,Home,No,434c9b5ae5,West,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Prenatal Checkup,Gynecology,3,0,Self-Pay,Home - Follow-up Advised,No,bdd2d3af3a,South,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Gum Checkup,Dental,3,0,Medicaid,Home - Follow-up Advised,No,8b940be7fb,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Male,Growth Checkup,Pediatrics,3,3,Medicaid,Home - Follow-up Advised,No,cd70bea023,Midwest,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Dental Cavity,Dental,3,3,Medicare,Home - Follow-up Advised,No,69f59c273b,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Allergy,Dermatology,3,0,Self-Pay,Home,No,1da51b8d8f,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Fever,General Medicine,2,1,Medicare,Home - Follow-up Advised,No,8241649609,South,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Female,Vaccination Visit,Pediatrics,4,0,Private,Home,No,6e4001871c,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Mild Sinus Congestion,ENT,1,2,Self-Pay,Home - Follow-up Advised,No,e3d6c4d459,Midwest,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Hearing Checkup,ENT,4,1,Private,Home - Follow-up Advised,No,ad48ff9941,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Minor Acne,Dermatology,2,0,Private,Home,No,7b1a278f5a,West,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Seasonal Flu,General Medicine,3,3,Self-Pay,Home,No,d6d824abba,Midwest,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,General Consultation,Gynecology,2,2,Self-Pay,Home - Follow-up Advised,Yes,29db0c6782,Midwest,2023-12,2023-12,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Minor Headache,General Medicine,1,2,Self-Pay,Home - Follow-up Advised,No,8c1f104621,South,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Minor Headache,General Medicine,1,0,Medicaid,Home,Yes,ad57366865,Northeast,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Routine Checkup,General Medicine,2,0,Medicaid,Home,No,16dc368a89,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Routine Cleaning,Dental,2,0,Private,Home,No,37834f2f25,South,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Mild Sinus Congestion,ENT,2,0,Self-Pay,Home,No,454f63ac30,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Gum Checkup,Dental,2,0,Private,Home - Follow-up Advised,No,5ef6fdf325,South,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,General Consultation,Gynecology,4,3,Private,Home,No,1253e9373e,Northeast,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home,No,482d9673cf,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,General Consultation,Gynecology,4,3,Self-Pay,Home,No,3346f2bbf6,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Routine Cleaning,Dental,1,0,Private,Home - Follow-up Advised,No,9537f32ec7,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Ear Infection,Pediatrics,1,2,Self-Pay,Home - Follow-up Advised,No,0fd42b3f73,Northeast,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Mild Skin Rash,Dermatology,1,2,Medicare,Home,No,9bdb2af679,South,2023-06,2023-06,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Gum Checkup,Dental,2,0,Self-Pay,Home,No,f6e0a1e2ac,Midwest,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Seasonal Flu,General Medicine,3,2,Private,Home,No,b1556dea32,West,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Seasonal Flu,General Medicine,4,1,Self-Pay,Home - Follow-up Advised,No,6c658ee83f,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Routine Skin Checkup,Dermatology,2,0,Medicare,Home,No,9f1f9dce31,South,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Minor Acne,Dermatology,3,3,Medicare,Home,No,28dae7c8bd,South,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Minor Acne,Dermatology,2,0,Self-Pay,Home,No,e5b861a6d8,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Vaccination Visit,Pediatrics,4,0,Self-Pay,Home,No,2ac878b0e2,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Mild Sinus Congestion,ENT,1,3,Self-Pay,Home,No,85daaf6f70,West,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Hearing Checkup,ENT,4,0,Private,Home - Follow-up Advised,No,3038bfb575,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home,No,2abaca4911,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Vaccination Visit,Pediatrics,2,0,Medicaid,Home - Follow-up Advised,No,89aa1e5800,Midwest,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Common Cold,Pediatrics,2,1,Private,Home,Yes,1be0034108,Midwest,2023-04,2023-04,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,General Consultation,Gynecology,3,2,Medicare,Home - Follow-up Advised,No,a665a45920,West,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Gum Checkup,Dental,1,0,Medicaid,Home - Follow-up Advised,No,6affdae3b3,South,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Dental Cavity,Dental,4,3,Private,Home - Follow-up Advised,No,0f8ef3377b,West,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Gum Checkup,Dental,1,0,Self-Pay,Home,No,65a699905c,Midwest,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Mild Skin Rash,Dermatology,2,0,Self-Pay,Home - Follow-up Advised,No,922c795421,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Tooth Sensitivity,Dental,1,2,Medicaid,Home,No,2747b7c718,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Tooth Sensitivity,Dental,1,2,Medicare,Home - Follow-up Advised,No,6566230e3a,Midwest,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Ear Infection,Pediatrics,3,3,Medicare,Home,No,38d66d9692,West,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Male,Mild Fever,General Medicine,4,2,Medicare,Home,Yes,eeca91fd43,Northeast,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Dental Cavity,Dental,3,0,Medicare,Home - Follow-up Advised,No,dbb1ded63b,Northeast,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Minor Acne,Dermatology,4,1,Medicaid,Home - Follow-up Advised,No,d2f483672c,South,2023-07,2023-07,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Prenatal Checkup,Gynecology,4,0,Self-Pay,Home - Follow-up Advised,No,5d389f5e2e,West,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Mild Fever,Pediatrics,3,3,Private,Home,No,13671077b6,Northeast,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Wisdom Tooth Checkup,Dental,1,0,Medicare,Home - Follow-up Advised,No,36ebe205bc,South,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,d80eae6e96,South,2023-07,2023-07,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Minor Headache,General Medicine,1,1,Medicaid,Home - Follow-up Advised,No,d6a4031733,Northeast,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Routine Checkup,Gynecology,2,0,Medicare,Home - Follow-up Advised,No,8d27ba37c5,South,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Dental Cavity,Dental,1,3,Private,Home - Follow-up Advised,No,dbae772db2,South,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Allergy,Dermatology,2,2,Self-Pay,Home,No,2c7d5490e6,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Routine Checkup,General Medicine,1,0,Self-Pay,Home - Follow-up Advised,No,d4ee9f58e5,West,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Dental Cavity,Dental,1,1,Medicaid,Home,No,d6f0c71ef0,West,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Allergy,Dermatology,2,1,Private,Home - Follow-up Advised,No,5ec1a0c99d,South,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Common Cold,Pediatrics,4,3,Medicaid,Home,No,be47addbcb,South,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Dental Cavity,Dental,3,0,Self-Pay,Home - Follow-up Advised,No,0a5b046d07,South,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Routine Cleaning,Dental,3,0,Medicaid,Home,No,1d28c12056,South,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Sore Throat,ENT,1,0,Medicaid,Home - Follow-up Advised,No,ec2e990b93,West,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Growth Checkup,Pediatrics,4,2,Medicaid,Home,No,05ada863a4,Midwest,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Gum Checkup,Dental,4,0,Private,Home,No,9ae2bdd7be,Northeast,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,8e612bd1f5,Northeast,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Sore Throat,ENT,3,2,Medicare,Home,No,043066daf2,Northeast,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Hearing Checkup,ENT,4,2,Medicare,Home - Follow-up Advised,No,620c9c3321,West,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Seasonal Flu,General Medicine,1,3,Medicaid,Home - Follow-up Advised,No,1d0ebea552,West,2023-03,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Routine Cleaning,Dental,2,0,Private,Home,No,210e3b160c,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Mild Fever,General Medicine,2,3,Private,Home,No,0fecf9247f,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Hearing Checkup,ENT,3,1,Private,Home - Follow-up Advised,No,c75de23d89,West,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Ear Infection,Pediatrics,1,0,Medicare,Home - Follow-up Advised,No,7ed8f0f3b7,South,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,Gum Checkup,Dental,2,0,Medicaid,Home,No,ff2ccb6ba4,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Sore Throat,ENT,3,1,Private,Home,No,a512db2741,Midwest,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Allergy,Dermatology,4,0,Medicaid,Home - Follow-up Advised,No,bb668ca955,Northeast,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,79d6eaa267,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Sore Throat,ENT,4,2,Medicare,Home - Follow-up Advised,No,3d3286f7cd,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Growth Checkup,Pediatrics,2,1,Private,Home,No,3f9807cb9a,West,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Mild Fever,Pediatrics,2,1,Self-Pay,Home - Follow-up Advised,No,bc52dd6342,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Common Cold,General Medicine,2,1,Medicaid,Home,No,e0f05da93a,West,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Gum Checkup,Dental,2,0,Medicaid,Home - Follow-up Advised,No,73d3f1ba06,South,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Routine Checkup,Gynecology,3,0,Medicaid,Home,No,80c3cd40fa,West,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Male,Ear Infection,ENT,3,2,Medicaid,Home,No,f57e5cb1f4,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Ear Infection,ENT,4,2,Self-Pay,Home,No,734d0759cd,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Gum Checkup,Dental,3,0,Medicaid,Home - Follow-up Advised,No,284de502c9,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Mild Fever,General Medicine,3,3,Private,Home - Follow-up Advised,No,68519a9eca,Midwest,2023-02,2023-03,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Mild Skin Rash,Dermatology,2,3,Medicare,Home,No,4a8596a779,South,2023-03,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Female,Common Cold,Pediatrics,4,1,Medicare,Home - Follow-up Advised,No,41e521adf8,West,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Mild Skin Rash,Dermatology,4,2,Self-Pay,Home - Follow-up Advised,Yes,dac53c17c2,West,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Mild Sinus Congestion,ENT,2,3,Medicare,Home - Follow-up Advised,No,cba28b89eb,South,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,8cd2510271,Midwest,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Female,Mild Cramps,Gynecology,1,2,Medicaid,Home - Follow-up Advised,No,01d54579da,South,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Mild Fever,Pediatrics,2,2,Private,Home,No,3068430da9,Midwest,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Allergy,Dermatology,4,2,Private,Home,No,7b69759630,West,2023-07,2023-08,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,General Consultation,Gynecology,3,2,Medicaid,Home,No,580811fa95,South,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+13-24,Female,Ear Infection,ENT,4,0,Self-Pay,Home,No,bfa7634640,Midwest,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Common Cold,General Medicine,3,0,Medicaid,Home - Follow-up Advised,Yes,b8aed072d2,West,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Ear Infection,Pediatrics,3,0,Medicare,Home - Follow-up Advised,No,52f11620e3,South,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Minor Headache,General Medicine,2,1,Self-Pay,Home - Follow-up Advised,No,61a229bae1,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Mild Skin Rash,Dermatology,2,2,Private,Home - Follow-up Advised,No,2811745d7b,West,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Tooth Sensitivity,Dental,3,0,Medicaid,Home,No,38b2d03f32,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Routine Cleaning,Dental,3,0,Private,Home - Follow-up Advised,No,d6061bbee6,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Growth Checkup,Pediatrics,4,2,Self-Pay,Home,No,7045d16ae7,Midwest,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Hearing Checkup,ENT,1,0,Private,Home,No,2397346b45,Northeast,2023-07,2023-07,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Gum Checkup,Dental,2,0,Self-Pay,Home,No,70260742c2,West,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Prenatal Checkup,Gynecology,1,0,Self-Pay,Home - Follow-up Advised,No,eb3be230bb,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Minor Headache,General Medicine,4,0,Medicaid,Home,No,684fe39f03,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Female,Routine Checkup,Gynecology,2,0,Self-Pay,Home - Follow-up Advised,Yes,7559ca4a95,West,2023-04,2023-04,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,General Consultation,Gynecology,3,1,Private,Home,Yes,1dfacb2ea5,West,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Allergy,Dermatology,4,3,Self-Pay,Home,No,b4bbe448fd,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,Routine Cleaning,Dental,4,0,Private,Home,No,8bcbb4c131,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home,No,a4e00d7e6a,Northeast,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Ear Infection,Pediatrics,3,2,Medicare,Home - Follow-up Advised,No,5a39cadd1b,Midwest,2023-10,2023-10,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,Mild Cramps,Gynecology,4,1,Self-Pay,Home,Yes,27badc983d,Midwest,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Mild Sinus Congestion,ENT,4,2,Medicare,Home - Follow-up Advised,No,43974ed740,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Allergy,Dermatology,4,3,Medicare,Home - Follow-up Advised,No,c17edaae86,South,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Mild Skin Rash,Dermatology,1,1,Medicaid,Home - Follow-up Advised,No,4621c1d55f,West,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Seasonal Flu,General Medicine,4,1,Medicare,Home - Follow-up Advised,No,fc56dbc6d4,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Mild Fever,Pediatrics,2,1,Self-Pay,Home,No,f8809aff4d,Northeast,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,General Consultation,Gynecology,3,2,Medicaid,Home - Follow-up Advised,No,5cf4e26bd3,Northeast,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Routine Cleaning,Dental,1,0,Medicare,Home,No,968076be2e,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Female,Routine Cleaning,Dental,4,0,Medicare,Home - Follow-up Advised,No,8df66f64b5,Midwest,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Wisdom Tooth Checkup,Dental,4,0,Medicare,Home - Follow-up Advised,No,83f814f7a9,South,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Ear Infection,Pediatrics,1,0,Private,Home - Follow-up Advised,No,d29d53701d,Midwest,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,Minor Headache,General Medicine,3,3,Private,Home - Follow-up Advised,No,093434a3ee,South,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Hearing Checkup,ENT,3,2,Private,Home - Follow-up Advised,No,fa2b7af0a8,South,2023-09,2023-10,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Common Cold,General Medicine,3,1,Medicaid,Home - Follow-up Advised,No,d48ff4b2f6,South,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,General Consultation,Gynecology,3,1,Private,Home,No,802b906a18,West,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Hearing Checkup,ENT,1,1,Self-Pay,Home - Follow-up Advised,No,d86580a57f,South,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Ear Infection,ENT,3,3,Private,Home,No,0f4121d0ef,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Vaccination Visit,Pediatrics,4,1,Private,Home - Follow-up Advised,No,16badfc620,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Routine Skin Checkup,Dermatology,3,0,Private,Home,No,5966abd0cb,Midwest,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Gum Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,314f04b30f,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Vaccination Visit,Pediatrics,1,3,Medicaid,Home,No,36790ecd55,South,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Growth Checkup,Pediatrics,3,2,Private,Home,No,67e9c3aceb,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Tooth Sensitivity,Dental,4,1,Self-Pay,Home - Follow-up Advised,No,9b87151232,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Ear Infection,ENT,1,3,Medicaid,Home - Follow-up Advised,No,56f4da26ed,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Sore Throat,ENT,3,2,Medicaid,Home - Follow-up Advised,No,84a5092e4a,Northeast,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Female,Wisdom Tooth Checkup,Dental,3,0,Medicaid,Home,No,0e65238108,West,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+13-24,Female,Routine Checkup,Gynecology,4,0,Medicaid,Home - Follow-up Advised,No,8f1f64db81,South,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Wisdom Tooth Checkup,Dental,3,0,Medicaid,Home,No,dfe62e836a,Northeast,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Tooth Sensitivity,Dental,3,1,Self-Pay,Home - Follow-up Advised,No,9d693eeee1,West,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Routine Checkup,General Medicine,2,0,Private,Home - Follow-up Advised,No,0849029548,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Dental Cavity,Dental,3,1,Medicare,Home - Follow-up Advised,No,a0eaec5a55,South,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home,No,138d9e809e,South,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Seasonal Flu,General Medicine,1,1,Self-Pay,Home - Follow-up Advised,Yes,835d5e8314,West,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Common Cold,General Medicine,4,1,Medicaid,Home - Follow-up Advised,No,c0509a487a,Midwest,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Dental Cavity,Dental,1,3,Private,Home,No,114bd151f8,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Ear Infection,Pediatrics,4,0,Self-Pay,Home - Follow-up Advised,No,0a2d643bfd,South,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Mild Fever,General Medicine,2,1,Medicare,Home,No,9a049b03f6,West,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Growth Checkup,Pediatrics,4,3,Private,Home,No,f0bc318fb8,West,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Minor Headache,General Medicine,1,0,Medicare,Home - Follow-up Advised,No,8ae4c23b80,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Wisdom Tooth Checkup,Dental,4,0,Self-Pay,Home,No,79bf08685d,Midwest,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Sore Throat,ENT,2,0,Medicaid,Home,No,6af1f692e9,South,2023-10,2023-10,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Routine Cleaning,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,749fc650ca,Midwest,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Sore Throat,ENT,3,1,Self-Pay,Home,No,1406369760,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Mild Fever,Pediatrics,4,3,Self-Pay,Home - Follow-up Advised,No,72440a20f5,West,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Common Cold,Pediatrics,3,0,Medicare,Home - Follow-up Advised,No,82c01ce15b,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Ear Infection,ENT,1,2,Self-Pay,Home,Yes,011af72a91,South,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Dental Cavity,Dental,4,0,Private,Home,No,37c20f19f3,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Minor Acne,Dermatology,2,1,Private,Home - Follow-up Advised,No,396f804443,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Tooth Sensitivity,Dental,2,0,Self-Pay,Home,Yes,766cb53c75,Midwest,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,Allergy,Dermatology,4,1,Self-Pay,Home,No,9f484139a2,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,General Consultation,Gynecology,3,3,Medicaid,Home - Follow-up Advised,Yes,1e472b39b1,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Mild Skin Rash,Dermatology,1,2,Self-Pay,Home,Yes,c75d3f1f5b,Midwest,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Mild Cramps,Gynecology,4,1,Medicaid,Home,No,d6e5a20b30,Midwest,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Common Cold,General Medicine,4,0,Medicare,Home,No,e7866fdc66,South,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Dental Cavity,Dental,3,0,Medicare,Home,No,9512d95d00,South,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,Routine Checkup,Gynecology,4,0,Private,Home,No,9556b82499,West,2023-04,2023-04,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Common Cold,General Medicine,4,1,Private,Home,No,51e8ea280b,South,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Mild Fever,General Medicine,2,3,Medicare,Home,No,4c970004b0,South,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Mild Cramps,Gynecology,4,3,Medicare,Home,No,a30f4ef421,Northeast,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Hearing Checkup,ENT,2,1,Medicaid,Home,No,7c252ab334,West,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Mild Skin Rash,Dermatology,4,1,Medicaid,Home,No,39bb88f40d,Northeast,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,General Consultation,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,e888a676e1,Midwest,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Gum Checkup,Dental,1,0,Private,Home,No,9e6a72557a,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Mild Cramps,Gynecology,1,3,Medicare,Home - Follow-up Advised,No,4be84111a6,South,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Ear Infection,Pediatrics,3,0,Self-Pay,Home,No,bba58959c3,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Allergy,General Medicine,2,2,Private,Home,No,768b84ef05,South,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Growth Checkup,Pediatrics,2,2,Medicaid,Home,No,ea5b27556f,Midwest,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Mild Skin Rash,Dermatology,1,2,Medicaid,Home,No,8acc23987b,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Allergy,General Medicine,3,1,Private,Home,No,8b496bf96b,West,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Male,Common Cold,General Medicine,4,2,Medicare,Home,No,f747870ae6,Midwest,2023-08,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Female,Hearing Checkup,ENT,3,3,Medicaid,Home,No,d8d1790737,South,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Mild Fever,Pediatrics,3,3,Medicaid,Home - Follow-up Advised,No,3635a91e3d,West,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Routine Cleaning,Dental,2,0,Self-Pay,Home - Follow-up Advised,No,1c6c0bb2c7,West,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,Allergy,Dermatology,2,0,Medicaid,Home,Yes,303c8bd558,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home,Yes,718127812c,Northeast,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Common Cold,General Medicine,4,2,Private,Home,No,3a1dfb05d7,Midwest,2023-07,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Routine Checkup,General Medicine,2,0,Medicare,Home - Follow-up Advised,No,c76b405781,South,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Routine Skin Checkup,Dermatology,1,1,Medicare,Home,No,27d719c754,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Common Cold,Pediatrics,4,2,Private,Home - Follow-up Advised,Yes,ee62de25cc,South,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Wisdom Tooth Checkup,Dental,2,0,Medicaid,Home,No,efd96aedf3,Midwest,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Common Cold,Pediatrics,3,0,Medicaid,Home,No,7f0a22117f,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Sore Throat,ENT,1,1,Private,Home,No,71a1c003a2,South,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+0-12,Other,Growth Checkup,Pediatrics,3,0,Private,Home,Yes,27e1615212,South,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Common Cold,Pediatrics,1,3,Medicare,Home - Follow-up Advised,No,e0850a775c,West,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Allergy,General Medicine,2,1,Medicaid,Home - Follow-up Advised,No,1e68ed4e3d,Northeast,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Sore Throat,ENT,4,3,Private,Home,No,a0d177b496,Northeast,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Ear Infection,Pediatrics,4,0,Medicaid,Home - Follow-up Advised,No,00328ce57b,West,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Mild Sinus Congestion,ENT,3,0,Medicare,Home,No,d7cdaa5ca0,Northeast,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Allergy,General Medicine,2,1,Private,Home,No,23c657f2ef,South,2023-10,2023-10,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Ear Infection,Pediatrics,2,1,Medicaid,Home - Follow-up Advised,No,af180e4359,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Sore Throat,ENT,2,2,Self-Pay,Home,No,09895de040,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Routine Checkup,General Medicine,2,0,Medicare,Home - Follow-up Advised,No,3351200784,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Common Cold,General Medicine,1,1,Medicaid,Home,No,6db6eb4af1,Midwest,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Ear Infection,ENT,2,1,Self-Pay,Home - Follow-up Advised,No,7cb676d571,Northeast,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Ear Infection,Pediatrics,2,2,Medicare,Home,No,2cfc8ccbd7,West,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Ear Infection,ENT,1,1,Self-Pay,Home,No,9cfd3c755b,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+13-24,Other,Tooth Sensitivity,Dental,4,2,Private,Home - Follow-up Advised,No,a0f8b2c4cb,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Tooth Sensitivity,Dental,4,0,Self-Pay,Home - Follow-up Advised,Yes,4c15f47afe,South,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,General Consultation,Gynecology,4,0,Medicare,Home,No,76ebdb6d45,Northeast,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Dental Cavity,Dental,3,0,Medicare,Home - Follow-up Advised,No,308831041e,South,2023-02,2023-02,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Gum Checkup,Dental,1,0,Self-Pay,Home,No,983bd614bb,West,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Common Cold,General Medicine,3,3,Medicaid,Home - Follow-up Advised,No,c3ea99f86b,South,2023-04,2023-04,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Male,Hearing Checkup,ENT,4,0,Private,Home - Follow-up Advised,No,f32828acec,Midwest,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Common Cold,Pediatrics,1,2,Self-Pay,Home,No,8bd9c0d453,West,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Mild Cramps,Gynecology,2,3,Medicaid,Home - Follow-up Advised,No,d874e4e4a5,West,2023-10,2023-10,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Wisdom Tooth Checkup,Dental,3,0,Private,Home,No,090d3859ff,Midwest,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Minor Headache,General Medicine,1,1,Self-Pay,Home - Follow-up Advised,Yes,38b83caefa,Midwest,2023-07,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Sore Throat,ENT,1,3,Medicare,Home,No,6d976934be,West,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Mild Fever,Pediatrics,1,3,Self-Pay,Home,Yes,48a1706eca,Midwest,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Sinus Congestion,ENT,4,0,Self-Pay,Home - Follow-up Advised,No,43c727ee4f,West,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Minor Headache,General Medicine,1,3,Self-Pay,Home,No,226f76b55a,West,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Female,Routine Checkup,General Medicine,3,0,Self-Pay,Home - Follow-up Advised,No,20e9c64c05,West,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Female,Seasonal Flu,General Medicine,1,3,Self-Pay,Home - Follow-up Advised,No,865736a1c3,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Tooth Sensitivity,Dental,3,2,Self-Pay,Home,Yes,8efbbe9bc1,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Wisdom Tooth Checkup,Dental,1,0,Medicare,Home - Follow-up Advised,No,748064be03,Midwest,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Minor Acne,Dermatology,1,1,Medicaid,Home - Follow-up Advised,No,377adeb4cd,Midwest,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Mild Fever,Pediatrics,4,0,Private,Home - Follow-up Advised,No,7a20311cf7,South,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,General Consultation,Gynecology,3,1,Self-Pay,Home - Follow-up Advised,No,8d1ede4f88,Midwest,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Mild Sinus Congestion,ENT,3,0,Private,Home - Follow-up Advised,No,aae0212936,Midwest,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Mild Fever,Pediatrics,1,3,Private,Home - Follow-up Advised,No,156091ee08,Midwest,2023-11,2023-12,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Ear Infection,ENT,3,2,Self-Pay,Home - Follow-up Advised,No,8882046218,West,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Growth Checkup,Pediatrics,1,3,Private,Home - Follow-up Advised,No,8d23cf6c86,West,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Dental Cavity,Dental,3,2,Medicaid,Home - Follow-up Advised,No,f10d91a759,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Mild Fever,Pediatrics,3,3,Medicare,Home,No,3949ac1596,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,General Consultation,Gynecology,3,1,Medicare,Home - Follow-up Advised,No,1038e0b72d,Midwest,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Mild Sinus Congestion,ENT,3,1,Private,Home - Follow-up Advised,No,9e11c362bc,South,2023-10,2023-10,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Routine Skin Checkup,Dermatology,2,2,Medicaid,Home - Follow-up Advised,No,a4e987d175,South,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Female,Gum Checkup,Dental,4,0,Private,Home,No,02cca3803b,South,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Minor Acne,Dermatology,2,0,Medicare,Home,No,2452984f72,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Vaccination Visit,Pediatrics,2,2,Medicaid,Home,No,0791963ca2,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Ear Infection,Pediatrics,4,1,Self-Pay,Home - Follow-up Advised,No,5426d2ca50,West,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Common Cold,General Medicine,3,0,Medicare,Home,No,0bba869d7f,Midwest,2023-07,2023-07,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Vaccination Visit,Pediatrics,3,3,Medicare,Home,No,7104741a92,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Mild Cramps,Gynecology,4,2,Medicaid,Home,No,556d7dc3a1,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Seasonal Flu,General Medicine,1,1,Medicare,Home,No,058d5d43bf,Midwest,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Mild Cramps,Gynecology,1,0,Private,Home,No,7acc684a84,West,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Routine Checkup,Gynecology,2,0,Medicare,Home,No,eaa0689a09,Midwest,2023-08,2023-08,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Routine Skin Checkup,Dermatology,4,1,Private,Home,No,8ede6b2634,Northeast,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Prenatal Checkup,Gynecology,2,0,Medicaid,Home - Follow-up Advised,No,5d8f6cce53,South,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Growth Checkup,Pediatrics,1,0,Private,Home - Follow-up Advised,No,fc95ce1766,South,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Mild Skin Rash,Dermatology,3,3,Medicaid,Home - Follow-up Advised,No,9644294ac4,Midwest,2023-04,2023-05,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Fever,General Medicine,1,3,Private,Home,No,524b2d27a1,Northeast,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Tooth Sensitivity,Dental,3,0,Medicaid,Home,No,023849c389,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Wisdom Tooth Checkup,Dental,2,0,Private,Home,No,3c15285c04,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Allergy,General Medicine,2,3,Self-Pay,Home - Follow-up Advised,No,02e6295d8f,Midwest,2023-10,2023-10,Routine visit for [CONDITION]; no complications noted.
+13-24,Female,General Consultation,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,da70dfa4d9,Midwest,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Routine Skin Checkup,Dermatology,4,0,Medicare,Home - Follow-up Advised,No,6aac0cf87a,Midwest,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Ear Infection,Pediatrics,4,1,Self-Pay,Home,No,2289b221b3,West,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Vaccination Visit,Pediatrics,4,1,Self-Pay,Home,No,06b2d82840,West,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Allergy,General Medicine,1,3,Private,Home - Follow-up Advised,No,72ba187b05,West,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Routine Checkup,General Medicine,2,0,Self-Pay,Home - Follow-up Advised,No,deeeb5df3f,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Cramps,Gynecology,3,3,Self-Pay,Home,No,04a8708c3a,Midwest,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Mild Fever,General Medicine,1,2,Private,Home,No,9a72c24f2f,Midwest,2023-05,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Mild Fever,General Medicine,4,0,Medicare,Home - Follow-up Advised,No,459535faa3,South,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Allergy,General Medicine,4,0,Self-Pay,Home,Yes,09a1b036b8,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Hearing Checkup,ENT,2,1,Medicare,Home,No,355d8c0ee4,West,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Hearing Checkup,ENT,3,1,Self-Pay,Home - Follow-up Advised,Yes,03a3d955b8,West,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+0-12,Other,Growth Checkup,Pediatrics,2,2,Medicare,Home,No,2ab0ce7632,South,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Allergy,Dermatology,1,2,Medicaid,Home - Follow-up Advised,No,62a0eae98b,Midwest,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Routine Skin Checkup,Dermatology,1,0,Self-Pay,Home,No,9197e4844a,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Routine Cleaning,Dental,2,0,Private,Home - Follow-up Advised,No,838f461c2f,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Wisdom Tooth Checkup,Dental,2,0,Self-Pay,Home,No,73daa9289d,Northeast,2023-12,2023-12,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Mild Skin Rash,Dermatology,1,2,Private,Home - Follow-up Advised,No,3963317a2b,Midwest,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Vaccination Visit,Pediatrics,4,2,Medicare,Home,No,a43231c221,Northeast,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Routine Checkup,Gynecology,3,0,Medicare,Home,No,b3dfdc6efe,South,2023-10,2023-10,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Male,Wisdom Tooth Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,4e47eb5525,West,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Minor Headache,General Medicine,1,1,Medicare,Home - Follow-up Advised,No,600b4cdf20,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Other,Routine Cleaning,Dental,3,0,Medicaid,Home - Follow-up Advised,No,0788979fc9,Northeast,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Ear Infection,ENT,2,3,Medicare,Home,No,8e6aee9efa,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Other,Allergy,General Medicine,3,0,Self-Pay,Home - Follow-up Advised,No,5f193b350c,South,2023-05,2023-05,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Gum Checkup,Dental,1,0,Private,Home,No,f1607c19a0,Northeast,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,Minor Acne,Dermatology,1,3,Medicare,Home,No,9b15fed64e,South,2023-10,2023-10,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Common Cold,General Medicine,2,0,Medicaid,Home - Follow-up Advised,No,62f77e7d61,Midwest,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Mild Cramps,Gynecology,1,0,Private,Home,No,e52d08747b,South,2023-12,2023-12,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Ear Infection,ENT,3,0,Self-Pay,Home - Follow-up Advised,No,01299ac657,Midwest,2023-06,2023-06,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Prenatal Checkup,Gynecology,4,0,Medicaid,Home,No,de5872c6bb,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Routine Checkup,General Medicine,1,0,Private,Home - Follow-up Advised,No,12e2c8df50,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Vaccination Visit,Pediatrics,2,1,Medicare,Home,No,2c4cf65733,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+61+,Male,Seasonal Flu,General Medicine,1,3,Medicaid,Home,No,21ef779311,South,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Tooth Sensitivity,Dental,1,1,Medicaid,Home,No,64c212df34,South,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Mild Cramps,Gynecology,3,1,Medicaid,Home - Follow-up Advised,No,2af4dd4839,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Growth Checkup,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,392a52e4f7,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Ear Infection,ENT,3,0,Medicare,Home,No,f65ccfbfec,South,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Mild Skin Rash,Dermatology,4,0,Medicare,Home,No,48b361d466,West,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Allergy,Dermatology,2,2,Self-Pay,Home,No,37b7351017,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Other,Allergy,Dermatology,4,1,Medicare,Home,No,131b0c35e2,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Minor Acne,Dermatology,2,3,Private,Home - Follow-up Advised,No,15a26c6fa5,South,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Mild Sinus Congestion,ENT,1,0,Medicaid,Home,No,25dac95b8f,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Other,Routine Skin Checkup,Dermatology,4,1,Self-Pay,Home - Follow-up Advised,No,ab5e292db6,South,2023-10,2023-10,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Mild Sinus Congestion,ENT,3,3,Medicaid,Home - Follow-up Advised,No,b98880883f,South,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Male,Sore Throat,ENT,3,0,Medicare,Home,No,48a1a756f2,South,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Allergy,Dermatology,4,3,Self-Pay,Home,No,a934c24475,Midwest,2023-02,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Seasonal Flu,General Medicine,2,1,Private,Home,No,6ea2fdb339,South,2023-10,2023-10,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Hearing Checkup,ENT,3,0,Private,Home,No,99a0b871c9,West,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Mild Fever,Pediatrics,3,1,Medicare,Home - Follow-up Advised,No,04d19fde0a,West,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Growth Checkup,Pediatrics,2,0,Self-Pay,Home,No,a3af7b3808,Northeast,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Ear Infection,ENT,4,0,Medicare,Home,No,3c1b7053f0,Northeast,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Hearing Checkup,ENT,2,3,Self-Pay,Home - Follow-up Advised,No,1d2028ddcd,Northeast,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Female,Prenatal Checkup,Gynecology,1,0,Medicaid,Home - Follow-up Advised,No,188c1fdca7,South,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Ear Infection,ENT,3,1,Self-Pay,Home - Follow-up Advised,No,0f78540965,West,2023-07,2023-07,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Gum Checkup,Dental,3,0,Self-Pay,Home,No,26d228663f,Northeast,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Female,Vaccination Visit,Pediatrics,4,2,Medicare,Home,No,dcaadad1cf,West,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+61+,Female,Seasonal Flu,General Medicine,2,0,Self-Pay,Home,No,b7c7470e59,Midwest,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,General Consultation,Gynecology,3,1,Private,Home,No,d26eae8782,South,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Mild Sinus Congestion,ENT,4,3,Private,Home,No,6b3c238ebc,South,2023-03,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Common Cold,Pediatrics,3,0,Medicare,Home,Yes,a73b320dc0,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Mild Cramps,Gynecology,1,1,Private,Home,No,f64f410744,South,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Tooth Sensitivity,Dental,4,3,Private,Home - Follow-up Advised,No,a5abb1500b,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Ear Infection,ENT,3,0,Medicaid,Home - Follow-up Advised,Yes,e6f47e008c,West,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,Vaccination Visit,Pediatrics,4,0,Private,Home - Follow-up Advised,No,480f5a4965,Midwest,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Allergy,Dermatology,3,0,Medicare,Home - Follow-up Advised,No,612111a352,Midwest,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Female,Routine Checkup,General Medicine,3,0,Medicare,Home - Follow-up Advised,No,52f14fc33e,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Prenatal Checkup,Gynecology,3,0,Medicare,Home,No,fabf5b7fed,South,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Common Cold,Pediatrics,1,3,Private,Home - Follow-up Advised,No,1c49f22f6d,South,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Male,Mild Sinus Congestion,ENT,4,2,Medicare,Home,No,8111eb1556,Northeast,2023-09,2023-09,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Routine Checkup,Gynecology,2,0,Self-Pay,Home,No,fc72c98a6c,West,2023-07,2023-07,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Mild Skin Rash,Dermatology,1,3,Medicaid,Home - Follow-up Advised,No,67e0bdb7b6,South,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Mild Sinus Congestion,ENT,3,2,Medicare,Home - Follow-up Advised,No,afcf8bc077,West,2023-08,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Female,Wisdom Tooth Checkup,Dental,2,0,Medicare,Home,No,4c8d5b6c69,Northeast,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Hearing Checkup,ENT,4,1,Private,Home,No,cc6aed2709,Northeast,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Mild Cramps,Gynecology,4,0,Private,Home,No,db55da3fc3,Midwest,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Routine Checkup,Gynecology,3,0,Medicaid,Home - Follow-up Advised,No,5092c37bcb,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Dental Cavity,Dental,2,1,Medicaid,Home - Follow-up Advised,No,5658b88806,West,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Minor Acne,Dermatology,4,2,Medicare,Home,No,814bb6b8dc,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Male,General Consultation,Gynecology,2,2,Medicaid,Home - Follow-up Advised,No,814fd2e8e4,South,2023-03,2023-03,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Female,Hearing Checkup,ENT,4,3,Medicare,Home,No,0dfcddb044,Northeast,2023-07,2023-07,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Routine Skin Checkup,Dermatology,1,3,Private,Home,No,9be3da431e,West,2023-03,2023-03,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Allergy,General Medicine,2,2,Private,Home - Follow-up Advised,No,42f25adecf,South,2023-02,2023-02,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Prenatal Checkup,Gynecology,1,0,Private,Home - Follow-up Advised,No,cbf2f7864f,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Mild Cramps,Gynecology,4,1,Self-Pay,Home - Follow-up Advised,No,2d1007980f,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,Allergy,General Medicine,2,2,Medicaid,Home,No,fed88b40ab,Midwest,2023-07,2023-08,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Tooth Sensitivity,Dental,4,3,Medicaid,Home,No,0a1f1256f9,Northeast,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Other,Sore Throat,ENT,4,1,Self-Pay,Home - Follow-up Advised,No,98f1f17f9a,South,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Prenatal Checkup,Gynecology,2,0,Medicaid,Home - Follow-up Advised,No,aaf01d71b5,West,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Male,Prenatal Checkup,Gynecology,3,0,Private,Home - Follow-up Advised,No,ea415bf50e,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Male,Vaccination Visit,Pediatrics,2,0,Private,Home - Follow-up Advised,No,5f2703a521,South,2023-01,2023-01,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Mild Skin Rash,Dermatology,4,0,Medicare,Home - Follow-up Advised,No,155d1cf609,Northeast,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Wisdom Tooth Checkup,Dental,2,0,Private,Home - Follow-up Advised,No,0ef962215c,South,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Mild Fever,Pediatrics,2,0,Self-Pay,Home - Follow-up Advised,No,18d37c950a,South,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+41-60,Other,Routine Checkup,Gynecology,4,0,Self-Pay,Home - Follow-up Advised,No,050a010ce2,Northeast,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+25-40,Female,Mild Skin Rash,Dermatology,2,2,Medicaid,Home,No,e3f6959781,South,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Growth Checkup,Pediatrics,1,2,Self-Pay,Home,No,2dfe70c432,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Allergy,Dermatology,4,1,Private,Home - Follow-up Advised,No,5627b4a8f9,Northeast,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Mild Fever,General Medicine,2,0,Self-Pay,Home,No,6d05621ab7,West,2023-12,2023-12,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+13-24,Other,Prenatal Checkup,Gynecology,3,0,Medicare,Home - Follow-up Advised,No,3538a1ef2e,West,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Mild Sinus Congestion,ENT,2,1,Medicaid,Home - Follow-up Advised,No,0e12831a70,South,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+13-24,Female,Routine Checkup,General Medicine,3,0,Medicaid,Home - Follow-up Advised,No,75c3e22319,Midwest,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Other,Allergy,Dermatology,3,1,Private,Home - Follow-up Advised,No,c498f3fe97,Midwest,2023-07,2023-07,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Female,Sore Throat,ENT,3,3,Private,Home,No,a4ecdd704d,South,2023-06,2023-06,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Mild Fever,Pediatrics,2,3,Private,Home,No,4a30a219a9,Midwest,2023-02,2023-02,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+61+,Other,Minor Acne,Dermatology,1,2,Medicaid,Home,No,83151157c1,South,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Growth Checkup,Pediatrics,3,0,Self-Pay,Home - Follow-up Advised,No,caa1aedb2a,South,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Ear Infection,ENT,1,1,Private,Home,No,549a2fac47,South,2023-02,2023-02,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Sore Throat,ENT,1,3,Medicaid,Home - Follow-up Advised,No,d83c7ee736,West,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Mild Fever,Pediatrics,4,1,Medicaid,Home - Follow-up Advised,No,48f89b6306,South,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,General Consultation,Gynecology,4,1,Medicaid,Home - Follow-up Advised,Yes,f626051bc9,West,2023-05,2023-05,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+0-12,Female,Minor Headache,General Medicine,2,0,Medicaid,Home,No,b3a8e0e1f9,South,2023-11,2023-11,Routine visit for [CONDITION]; no complications noted.
+25-40,Other,Dental Cavity,Dental,1,1,Private,Home - Follow-up Advised,No,353767b239,Northeast,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Male,Gum Checkup,Dental,3,0,Private,Home - Follow-up Advised,No,ad21a2b810,South,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Male,Routine Skin Checkup,Dermatology,3,0,Private,Home - Follow-up Advised,No,42f0bec331,South,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Male,Wisdom Tooth Checkup,Dental,1,0,Self-Pay,Home,No,841a05fd37,South,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Sore Throat,ENT,2,1,Private,Home - Follow-up Advised,Yes,de482c7ed5,Northeast,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Growth Checkup,Pediatrics,3,1,Private,Home - Follow-up Advised,No,da4d43f295,South,2023-03,2023-03,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Dental Cavity,Dental,2,1,Self-Pay,Home,No,06de973bb4,Midwest,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,Sore Throat,ENT,3,3,Private,Home,No,88b54564b2,West,2023-05,2023-05,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Female,Routine Cleaning,Dental,1,0,Medicaid,Home,Yes,ad3b835752,West,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Sore Throat,ENT,3,1,Medicare,Home,No,826e272853,South,2023-04,2023-05,Routine visit for [CONDITION]; no complications noted.
+25-40,Male,Sore Throat,ENT,3,0,Self-Pay,Home - Follow-up Advised,No,e078af3026,South,2023-06,2023-06,Routine visit for [CONDITION]; no complications noted.
+0-12,Other,Ear Infection,Pediatrics,1,1,Self-Pay,Home,No,1e5ee5e58c,South,2023-09,2023-09,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Ear Infection,Pediatrics,1,0,Self-Pay,Home - Follow-up Advised,No,c6bd343ae0,South,2023-08,2023-08,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Other,Common Cold,General Medicine,4,1,Private,Home - Follow-up Advised,No,30eec89ddd,West,2023-07,2023-07,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Other,Mild Fever,Pediatrics,2,0,Medicaid,Home - Follow-up Advised,No,064c3e311e,South,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+41-60,Female,Mild Fever,General Medicine,2,2,Medicaid,Home,No,b6cb293891,South,2023-11,2023-11,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+25-40,Male,Routine Checkup,General Medicine,3,0,Self-Pay,Home,No,3a8f6d79cd,West,2023-03,2023-03,Routine visit for [CONDITION]; no complications noted.
+41-60,Male,Prenatal Checkup,Gynecology,3,0,Medicaid,Home - Follow-up Advised,No,98144d79af,South,2023-08,2023-08,Routine visit for [CONDITION]; no complications noted.
+13-24,Female,Sore Throat,ENT,4,1,Medicare,Home,No,b1585fdb27,West,2023-12,2023-12,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Other,Vaccination Visit,Pediatrics,4,2,Self-Pay,Home - Follow-up Advised,No,e73cb13524,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Male,Mild Fever,Pediatrics,3,0,Medicare,Home,No,6e82b8197c,South,2023-04,2023-04,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Male,Minor Headache,General Medicine,3,3,Medicare,Home - Follow-up Advised,No,200dd69b70,Northeast,2023-09,2023-09,Routine visit for [CONDITION]; no complications noted.
+0-12,Female,Mild Fever,Pediatrics,4,2,Medicare,Home,No,9869a8a3a1,South,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+25-40,Female,General Consultation,Gynecology,4,3,Private,Home - Follow-up Advised,No,ddfe0e8d46,West,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Female,Ear Infection,ENT,4,1,Private,Home - Follow-up Advised,No,51d089cdaf,Midwest,2023-01,2023-01,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+13-24,Female,Vaccination Visit,Pediatrics,4,2,Medicare,Home - Follow-up Advised,No,d4679c618f,South,2023-06,2023-06,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Allergy,Dermatology,1,0,Medicare,Home,No,48ce32e8ec,South,2023-08,2023-08,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Other,Seasonal Flu,General Medicine,1,3,Medicaid,Home - Follow-up Advised,No,a42e815c58,South,2023-04,2023-04,Routine visit for [CONDITION]; no complications noted.
+0-12,Male,Mild Skin Rash,Dermatology,3,3,Private,Home - Follow-up Advised,No,5844a72aee,West,2023-12,2023-12,Routine visit for [CONDITION]; no complications noted.
+13-24,Male,General Consultation,Gynecology,2,1,Medicare,Home,No,86b700fab5,South,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Tooth Sensitivity,Dental,1,1,Medicare,Home,No,9b19f9ab81,Northeast,2023-11,2023-11,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+61+,Female,Allergy,General Medicine,4,0,Medicare,Home,No,a77b6cbdf6,West,2023-10,2023-10,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+13-24,Other,General Consultation,Gynecology,2,0,Medicaid,Home,No,e4be97ce76,Northeast,2023-11,2023-11,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Male,Routine Skin Checkup,Dermatology,3,2,Private,Home,No,cbd02d97b0,Northeast,2023-01,2023-01,Routine visit for [CONDITION]; no complications noted.
+61+,Other,Routine Skin Checkup,Dermatology,4,1,Medicaid,Home,No,227445a988,South,2023-12,2023-12,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+0-12,Female,Wisdom Tooth Checkup,Dental,1,0,Medicaid,Home - Follow-up Advised,No,23e8b01758,South,2023-10,2023-10,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+41-60,Other,Gum Checkup,Dental,2,0,Private,Home,No,560aa3e6e9,Midwest,2023-04,2023-04,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+41-60,Other,Mild Cramps,Gynecology,3,2,Medicare,Home - Follow-up Advised,No,d18b29d80a,Midwest,2023-06,2023-06,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Male,Prenatal Checkup,Gynecology,2,0,Private,Home,No,ac1270c505,Midwest,2023-05,2023-05,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+61+,Female,Allergy,Dermatology,3,0,Medicaid,Home,No,35bbce4007,South,2023-07,2023-07,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Female,Dental Cavity,Dental,1,2,Private,Home - Follow-up Advised,No,dcb5d6e69e,South,2023-09,2023-09,Patient presented with [CONDITION]; advised rest and follow-up as needed.
+0-12,Female,Mild Fever,Pediatrics,4,3,Private,Home,No,f138665c5a,Midwest,2023-12,2023-12,"[CONDITION] evaluated; patient responded well to care, sent home with advice."
+41-60,Female,Mild Sinus Congestion,ENT,3,2,Private,Home,No,db3defda18,South,2023-01,2023-01,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
+25-40,Male,Seasonal Flu,General Medicine,2,3,Self-Pay,Home,No,0604cd3138,Midwest,2023-06,2023-06,"Mild case of [CONDITION]; standard care provided, patient discharged same day."
